@@ -48,11 +48,20 @@ def fetch_news(query, total=100):
 
 
 def fetch_headlines(total=100):
-    """키워드 없이 헤드라인 + 섹션 피드를 통째로 수집."""
+    """키워드 없이 헤드라인 + 섹션 + 언론사 RSS를 통째로 수집."""
     items = _parse(TOP_URL, "헤드라인", total)
+    # 구글 뉴스 섹션 피드
     for topic in config.SECTIONS:
         got = _parse(SECTION_URL.format(topic=topic), topic, total)
         print(f"수집: {topic} → {len(got)}건")
+        items.extend(got)
+    # 언론사별 RSS (안 되는 피드는 0건으로 건너뜀)
+    for name, url in config.OUTLET_FEEDS:
+        try:
+            got = _parse(url, name, total)
+        except Exception:
+            got = []
+        print(f"수집: {name} → {len(got)}건")
         items.extend(got)
     return items
 
