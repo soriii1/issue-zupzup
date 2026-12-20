@@ -1,4 +1,7 @@
-"""1단계: 구글 뉴스 RSS로 기사를 수집해 data/raw.csv 로 저장. (API 키 불필요)"""
+"""1단계: 구글 뉴스 RSS로 기사 수집 → data/raw.csv. (API 키 불필요)
+
+기본은 '키워드 없이' 헤드라인 + 섹션 피드를 통째로 수집한다.
+→ 미리 정한 키워드에 묶이지 않아, 군집이 토픽을 스스로 발견한다."""
 import urllib.parse
 
 import feedparser
@@ -6,22 +9,22 @@ import pandas as pd
 
 import config
 
-# 구글 뉴스 RSS 검색 피드 (한국어)
-RSS_TEMPLATE = "https://news.google.com/rss/search?q={q}&hl=ko&gl=KR&ceid=KR:ko"
+BASE = "hl=ko&gl=KR&ceid=KR:ko"
+TOP_URL = f"https://news.google.com/rss?{BASE}"
+SECTION_URL = "https://news.google.com/rss/headlines/section/topic/{topic}?" + BASE
+SEARCH_URL = "https://news.google.com/rss/search?q={q}&" + BASE
 
 
-def fetch_news(query, total=100):
-    """키워드 하나에 대해 구글 뉴스 RSS에서 최신 기사를 가져옴."""
-    url = RSS_TEMPLATE.format(q=urllib.parse.quote(query))
-    feed = feedparser.parse(url)
+def _parse(url, source_label, total):
+    """RSS 피드 하나를 파싱해 기사 리스트 반환."""
     items = []
-    for e in feed.entries[:total]:
+    for e in feedparser.parse(url).entries[:total]:
         title = e.get("title", "")
         press = ""
         src = e.get("source")
         if src and getattr(src, "title", ""):
             press = src.title
-        # 구글 뉴스 제목 끝의 "- 언론사" 꼬리표 제거
+        # 구글 뉴스 제목 끝의 "- 언론사" 제거
         if " - " in title and (not press or title.endswith(" - " + press)):
             base, tail = title.rsplit(" - ", 1)
             title = base
@@ -31,19 +34,33 @@ def fetch_news(query, total=100):
             "press": press.strip(),
             "pubDate": e.get("published", ""),
             "link": e.get("link", ""),
-            "query": query,
+            "source": source_label,  # 어느 피드에서 왔는지 (seed 아님, 참고용)
         })
     return items
 
 
-def main():
-    all_items = []
-    for q in config.QUERIES:
-        got = fetch_news(q, config.ARTICLES_PER_QUERY)
-        print(f"수집: {q} → {len(got)}건")
-        all_items.extend(got)
+def fetch_news(query, total=100):
+    """키워드 검색 (데모 앱 app.py 에서 사용)."""
+    items = _parse(SEARCH_URL.format(q=urllib.parse.quote(query)), query, total)
+    for it in items:
+        it["query"] = query
+    return items
 
-    df = pd.DataFrame(all_items)
+
+def fetch_headlines(total=100):
+    """키워드 없이 헤드라인 + 섹션 피드를 통째로 수집."""
+    items = _parse(TOP_URL, "헤드라인", total)
+    for topic in config.SECTIONS:
+        got = _parse(SECTION_URL.format(topic=topic), topic, total)
+        print(f"수집: {topic} → {len(got)}건")
+        items.extend(got)
+    return items
+
+
+def main():
+    print("수집: 헤드라인")
+    items = fetch_headlines(config.ARTICLES_PER_QUERY)
+    df = pd.DataFrame(items)
     out = config.DATA_DIR / "raw.csv"
     df.to_csv(out, index=False, encoding="utf-8-sig")
     print(f"\n✅ 총 {len(df)}건 저장 → {out}")
