@@ -36,7 +36,7 @@
 ## 2026-12-21 · 문서 정리
 - **요청**: `CLAUDE.md`, `ai_log.md` 만들기, README를 프로젝트 소개처럼 다듬기, 작업마다 커밋.
 - **AI**: 프로젝트 구조·규칙을 담은 `CLAUDE.md` 작성, 이 기록 파일 작성, README 개편.
-- 커밋: `6597b71 docs: CLAUDE.md 추가`, 이후 커밋들
+- 커밋: `6597b71` CLAUDE.md, `09ebd4f` ai_log.md, `1ccd508` README 개편
 
 ---
 
