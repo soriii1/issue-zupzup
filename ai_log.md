@@ -38,6 +38,11 @@
 - **AI**: 프로젝트 구조·규칙을 담은 `CLAUDE.md` 작성, 이 기록 파일 작성, README 개편.
 - 커밋: `6597b71` CLAUDE.md, `09ebd4f` ai_log.md, `1ccd508` README 개편
 
+## 2026-12-21 · 브랜치 정리 + Next.js 프론트 생성
+- **요청**: feature 브랜치를 develop으로 바꾸고, Next.js로 프론트 폴더 만들기.
+- **AI**: `feature/umap-dimreduction`(UMAP 실험 커밋 `a371263`) 브랜치 이름을 `develop`으로 바꾸고, `main`의 문서 정리 커밋을 develop에 병합. `create-next-app`으로 `frontend/` 생성 (TypeScript, Tailwind, App Router, src 폴더).
+- **메모**: 아직 기본 템플릿 상태. Python 쪽 분석 결과를 받아올 API 연결은 다음 작업.
+
 ---
 
 ### 기록 양식

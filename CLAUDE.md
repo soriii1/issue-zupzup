@@ -18,7 +18,9 @@
 | `analyze.py` | 5단계 키워드·비중·시계열·2D 지도 그래프 → `outputs/` |
 | `compare.py` | K-means / 계층 / DBSCAN 실루엣 비교 → `outputs/algo_comparison.csv` |
 | `main.py` | 1~5단계 한 번에 실행 |
-| `app.py` | Streamlit 데모 (프론트) |
+| `app.py` | Streamlit 데모 |
+| `cluster_umap.py` | UMAP 차원축소 후 군집 실험 |
+| `frontend/` | Next.js 웹 프론트 (TypeScript, Tailwind, App Router, `src/app`) |
 
 `data/`, `outputs/`, `.venv/`는 `.gitignore`에 들어 있어 커밋되지 않는다.
 
@@ -28,9 +30,13 @@ source .venv/bin/activate
 python main.py          # 분석 파이프라인
 python compare.py       # 알고리즘 비교
 streamlit run app.py    # 데모
+
+cd frontend && npm install && npm run dev   # Next.js 프론트 (localhost:3000)
 ```
 
 ## 작업 규칙
+- 브랜치: `main`(제출·안정 버전) ← `develop`(작업 통합). 새 기능은 `develop`에서 하거나 `feature/<이름>`으로 따서 `develop`에 합친다.
+- `frontend/AGENTS.md`는 Next.js가 자동 생성한 파일이다. 이 Next.js 버전(16)은 예전과 API가 다를 수 있으니 코드 작성 전 `node_modules/next/dist/docs/`를 확인한다.
 - **작업 하나 끝날 때마다 커밋한다.** 여러 작업을 한 커밋에 섞지 않는다.
 - 커밋 메시지는 한국어, 접두어 사용: `feat:` 기능, `fix:` 버그, `docs:` 문서, `refactor:` 구조 변경, `chore:` 기타.
   예) `docs: README 프로젝트 소개 형식으로 정리`
