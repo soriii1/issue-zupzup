@@ -1,0 +1,297 @@
+{
+  "total": 412,
+  "sample": true,
+  "issues": [
+    {
+      "id": "snow",
+      "title": "한파와 폭설",
+      "summary": "밤사이 내린 눈과 강추위로 출근길 불편이 이어지고 있어요.",
+      "keywords": [
+        "한파",
+        "폭설",
+        "출근길"
+      ],
+      "count": 96,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "밤사이 많은 눈, 출근길 대중교통 증편",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4&hl=ko&gl=KR&ceid=KR:ko",
+          "image": "/mock/snow-1.png"
+        },
+        {
+          "title": "한파 길어지며 수도 동파 신고 늘어",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4&hl=ko&gl=KR&ceid=KR:ko",
+          "image": "/mock/snow-2.png"
+        },
+        {
+          "title": "빙판길 낙상 주의, 이면도로 제설 더뎌",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4&hl=ko&gl=KR&ceid=KR:ko",
+          "image": "/mock/snow-3.png"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "title": "연말 장바구니 물가",
+      "summary": "과일과 외식 가격이 오르면서 집에서 보내는 연말이 늘고 있어요.",
+      "keywords": [
+        "물가",
+        "딸기",
+        "외식비"
+      ],
+      "count": 78,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "딸기값 오르자 케이크 가격도 들썩",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EB%AC%BC%EA%B0%80%20%EB%94%B8%EA%B8%B0&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "연말 외식 대신 집밥, 간편식 찾는 손길",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EB%AC%BC%EA%B0%80%20%EB%94%B8%EA%B8%B0&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "대형마트 연말 할인 경쟁 시작",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EB%AC%BC%EA%B0%80%20%EB%94%B8%EA%B8%B0&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "생성형 AI 규칙 만들기",
+      "summary": "AI로 만든 콘텐츠를 어디까지 허용하고 표시할지 논의 중이에요.",
+      "keywords": [
+        "생성형 AI",
+        "저작권",
+        "표시제"
+      ],
+      "count": 64,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "AI로 만든 콘텐츠, 표시 기준 논의",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EC%A0%80%EC%9E%91%EA%B6%8C&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "창작자들 \"학습 데이터 공개해야\"",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EC%A0%80%EC%9E%91%EA%B6%8C&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "학교 과제 속 AI, 어디까지 허용할까",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EC%A0%80%EC%9E%91%EA%B6%8C&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    },
+    {
+      "id": "popup",
+      "title": "크리스마스 팝업",
+      "summary": "성수동을 중심으로 연말 팝업이 열리며 사람이 몰리고 있어요.",
+      "keywords": [
+        "팝업",
+        "성수",
+        "크리스마스"
+      ],
+      "count": 52,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "성수동 골목 채운 크리스마스 팝업",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%ED%8C%9D%EC%97%85%20%EC%84%B1%EC%88%98&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "대형 트리 앞 인파, 안전요원 늘려",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%ED%8C%9D%EC%97%85%20%EC%84%B1%EC%88%98&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "하루짜리 팝업 뒤 남는 쓰레기 고민",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%ED%8C%9D%EC%97%85%20%EC%84%B1%EC%88%98&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "title": "정시 원서 눈치싸움",
+      "summary": "원서 접수를 앞두고 합격선과 경쟁률에 관심이 쏠리고 있어요.",
+      "keywords": [
+        "정시",
+        "원서",
+        "경쟁률"
+      ],
+      "count": 41,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "정시 원서 접수 앞두고 설명회 북적",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%A0%95%EC%8B%9C%20%EC%9B%90%EC%84%9C&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "모집 인원 변화에 합격선 예측 엇갈려",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%A0%95%EC%8B%9C%20%EC%9B%90%EC%84%9C&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "수험생이 꼭 확인할 접수 마감 시각",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%A0%95%EC%8B%9C%20%EC%9B%90%EC%84%9C&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    },
+    {
+      "id": "flu",
+      "title": "독감 유행",
+      "summary": "독감 환자가 늘면서 병원 대기와 예방접종 문의가 많아졌어요.",
+      "keywords": [
+        "독감",
+        "예방접종",
+        "병원"
+      ],
+      "count": 33,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "독감 환자 늘며 동네 병원 대기 길어져",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EB%8F%85%EA%B0%90%20%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "지금 맞아도 될까, 예방접종 문답",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EB%8F%85%EA%B0%90%20%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "방학 앞둔 학교, 결석 관리 안내",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EB%8F%85%EA%B0%90%20%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    },
+    {
+      "id": "bookshop",
+      "title": "동네 책방의 겨울나기",
+      "summary": "손님이 줄어든 겨울, 작은 책방들이 모임으로 버티고 있어요.",
+      "keywords": [
+        "책방",
+        "독서모임",
+        "골목"
+      ],
+      "count": 11,
+      "hidden": true,
+      "articles": [
+        {
+          "title": "난로 옆 독서모임, 동네 책방의 겨울",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%B1%85%EB%B0%A9%20%EB%8F%85%EC%84%9C%EB%AA%A8%EC%9E%84&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "책보다 모임, 작은 책방이 사는 법",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%B1%85%EB%B0%A9%20%EB%8F%85%EC%84%9C%EB%AA%A8%EC%9E%84&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "골목 책방 지도 만든 주민들",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%B1%85%EB%B0%A9%20%EB%8F%85%EC%84%9C%EB%AA%A8%EC%9E%84&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "title": "빈집을 고쳐 쓰는 마을",
+      "summary": "비어 있던 집이 마을 공간과 숙소로 다시 쓰이고 있어요.",
+      "keywords": [
+        "빈집",
+        "마을",
+        "재생"
+      ],
+      "count": 9,
+      "hidden": true,
+      "articles": [
+        {
+          "title": "10년 빈집, 마을 부엌으로 바뀌다",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EB%B9%88%EC%A7%91%20%EB%A7%88%EC%9D%84&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "빈집 고쳐 한 달 살기 숙소로",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EB%B9%88%EC%A7%91%20%EB%A7%88%EC%9D%84&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "빈집 수리, 비용은 누가 내나",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EB%B9%88%EC%A7%91%20%EB%A7%88%EC%9D%84&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    },
+    {
+      "id": "sign",
+      "title": "공연장 수어 통역",
+      "summary": "수어 통역이 함께하는 공연이 조금씩 늘고 있어요.",
+      "keywords": [
+        "수어",
+        "공연",
+        "접근성"
+      ],
+      "count": 7,
+      "hidden": true,
+      "articles": [
+        {
+          "title": "무대 위 수어 통역사, 배우와 함께 서다",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%88%98%EC%96%B4%20%EA%B3%B5%EC%97%B0&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "자막과 수어로 함께 보는 연극",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%88%98%EC%96%B4%20%EA%B3%B5%EC%97%B0&hl=ko&gl=KR&ceid=KR:ko"
+        },
+        {
+          "title": "수어 통역 공연, 예매 정보는 부족",
+          "press": "예시신문",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/search?q=%EC%88%98%EC%96%B4%20%EA%B3%B5%EC%97%B0&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    }
+  ]
+}
