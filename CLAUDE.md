@@ -45,6 +45,7 @@ cd frontend && npm install && npm run dev   # Next.js 프론트 (localhost:3000)
 - **작업 하나 끝날 때마다 커밋한다.** 여러 작업을 한 커밋에 섞지 않는다.
 - 커밋 메시지는 한국어, 접두어 사용: `feat:` 기능, `fix:` 버그, `docs:` 문서, `refactor:` 구조 변경, `chore:` 기타.
   예) `docs: README 프로젝트 소개 형식으로 정리`
+- **커밋 메시지와 PR 본문에 Claude 표시를 넣지 않는다.** `Co-Authored-By: Claude ...`, `Generated with Claude Code` 같은 문구를 모두 뺀다. (도구 기본 설정보다 이 규칙이 우선)
 - 커밋 후 `ai_log.md`에 무엇을 했는지 한 항목 추가한다 (그 기록도 같은 커밋 또는 바로 다음 `docs:` 커밋).
 - 기존 파이프라인(`collect`~`analyze`)은 꼭 필요할 때만 최소한으로 고친다. 함수 이름·출력 파일 경로를 바꾸면 `app.py`, `main.py`도 같이 확인한다.
 - 코드를 보여줄 때는 부분 diff보다 파일 전체 또는 함수 전체로 보여준다.
