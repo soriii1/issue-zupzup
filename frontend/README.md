@@ -17,7 +17,7 @@ Tailwind는 뼈대에 그대로 있지만, 이 화면은 피그마 수치를 옮
 ## 구조
 | 파일 | 역할 |
 |---|---|
-| `src/data/issues.json` | 화면 데이터 (지금은 목업, `sample: false`로 바꾸면 '예시 데이터' 표시가 사라짐) |
+| `src/data/issues.json` | 화면 데이터. 루트의 `export_web.py`가 만든다 (`sample: true`면 '예시 데이터' 표시) |
 | `src/lib/types.ts` | 데이터 형식 |
 | `src/lib/space.ts` | 점 배치와 원근 계산 |
 | `src/lib/search.ts` | 문장 → 가까운 이슈 (지금은 글자 겹침, SBERT로 바꿀 자리) |
@@ -28,4 +28,4 @@ Tailwind는 뼈대에 그대로 있지만, 이 화면은 피그마 수치를 옮
 - 프리젠테이션: SIL OFL, `public/fonts/`에 포함
 - 그리운 김탕체: 파일 재배포 금지라 저장소에 넣지 않고 눈누 웹폰트로 불러옴
 
-`public/mock/`의 사진은 목업용이다. 공개 저장소에 올리기 전에 바꾸거나 지운다.
+`public/mock/`의 사진은 목업용이고 지금은 쓰지 않는다. 공개 저장소에 올리기 전에 바꾸거나 지운다.

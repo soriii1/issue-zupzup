@@ -83,6 +83,7 @@ streamlit run app.py
 ```bash
 python main.py       # 수집 → 정제 → 임베딩 → 군집 → 분석 한 번에
 python compare.py    # 알고리즘 비교
+python cluster_umap.py && python export_web.py   # 웹 화면 데이터 만들기
 ```
 그래프는 `outputs/` 폴더에 저장됩니다.
 
@@ -99,6 +100,12 @@ issue-zupzup/
 ├── cluster.py       # 4. 군집      → data/clustered.csv
 ├── analyze.py       # 5. 분석·그래프 → outputs/
 ├── compare.py       # 알고리즘 비교 → outputs/algo_comparison.csv
+├── cluster_umap.py  # UMAP + K-means → data/clustered_umap.csv
+├── export_web.py    # 웹 화면 데이터 → frontend/src/data/issues.json
+├── compare_umap.py  # UMAP 공간에서 알고리즘 비교
+├── baseline_rule.py # 키워드 규칙 기준선
+├── evaluate.py      # 구글 뉴스 섹션과 일치도 평가
+├── frontend/        # Next.js 웹 화면
 ├── CLAUDE.md        # AI 작업 규칙
 ├── ai_log.md        # AI 활용 기록
 └── requirements.txt
