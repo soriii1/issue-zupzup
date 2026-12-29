@@ -20,7 +20,7 @@
 | `main.py` | 1~5단계 한 번에 실행 |
 | `app.py` | Streamlit 데모 |
 | `cluster_umap.py` | UMAP 차원축소 후 군집 실험 |
-| `frontend/` | Next.js 웹 프론트 (TypeScript, Tailwind, App Router, `src/app`) |
+| `frontend/` | Next.js 웹 프론트 (TypeScript, App Router). 화면은 CSS Modules + Canvas 2D, 데이터는 `src/data/issues.json`(지금은 목업). 자세한 구조는 `frontend/README.md` |
 
 `data/`, `outputs/`, `.venv/`는 `.gitignore`에 들어 있어 커밋되지 않는다.
 
