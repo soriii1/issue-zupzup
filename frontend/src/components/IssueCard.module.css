@@ -1,0 +1,74 @@
+/* 피그마 topic(4:33) / topic(close)(4:34) 수치 그대로 */
+.card {
+  width: 100%;
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--card-ink);
+  line-height: 1.2;
+}
+.meta { font-size: 12px; }
+.title {
+  margin-top: 11px;
+  font: 400 32px/44px var(--font-title);
+}
+.summary { margin-top: 18px; font-size: 16px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chips li {
+  padding: 4px 8px;
+  border-radius: 16px;
+  background: var(--chip);
+  font-size: 15px;
+}
+/* 보이는 크기는 16px, 누르는 영역은 위아래로 넓힌다 */
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  margin: 12px 0 -14px auto;
+  padding: 0;
+  font-size: 14px;
+}
+.toggle img { transition: transform 0.3s; }
+.toggle img[data-open="true"] { transform: scaleY(-1); }
+
+.fold {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.fold[data-open="true"] { grid-template-rows: 1fr; }
+.clip { overflow: hidden; }
+.list {
+  display: grid;
+  gap: 12px;
+  padding-top: 26px;
+  max-height: calc(var(--room, 600px) - 212px);
+  overflow-y: auto;
+  touch-action: pan-y;
+}
+.list a {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 10px;
+  border-radius: 8px;
+}
+.list a:hover { background: #f4f4f4; }
+.list a:focus-visible { outline-offset: -2px; }
+.thumb {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 61px;
+  border-radius: 4px;
+  background: var(--chip);
+  object-fit: cover;
+  font: 17px/1.1 var(--font-title);
+  text-align: center;
+}
+.text { display: flex; flex-direction: column; justify-content: space-between; gap: 6px; min-height: 58px; }
+.headline { font-size: 16px; }
+.source { font-size: 13px; }

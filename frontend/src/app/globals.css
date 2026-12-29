@@ -1,26 +1,60 @@
 @import "tailwindcss";
 
+/* 그리운 김탕체: 파일 재배포가 금지라 저장소에 넣지 않고 눈누 웹폰트 주소를 쓴다 */
+@font-face {
+  font-family: "Griun KimTang";
+  src:
+    local("Griun KimTang"),
+    url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2609271756@griun-kimtang-rg/griun-kimtang-rg/Griun_KimTang-Rg.woff2") format("woff2");
+  font-display: swap;
+}
+/* 프리젠테이션: SIL OFL이라 파일을 함께 둔다 */
+@font-face {
+  font-family: "Freesentation";
+  src: url("/fonts/Freesentation-4Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Freesentation";
+  src: url("/fonts/Freesentation-6SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  --space: #121315;
+  --space-ink: #f3f1ec;
+  --space-dim: #a5a6a9;
+  --control: #2b2d32;
+  --control-hover: #3a3d43;
+  --accent: #ff6b4a;
+  /* 피그마 카드 값 */
+  --card: #ffffff;
+  --card-ink: #000000;
+  --chip: #e5e5e5;
+  --font-title: "Griun KimTang", "Freesentation", cursive;
+  --font-body: "Freesentation", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+* { box-sizing: border-box; min-width: 0; }
+html, body { height: 100%; }
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  overflow: hidden;
+  background: var(--space);
+  color: var(--space-ink);
+  font: 400 16px/1.45 var(--font-body);
+  word-break: keep-all;
+}
+h1, h2, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }

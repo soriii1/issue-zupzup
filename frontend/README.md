@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 이슈줍줍 프론트
 
-## Getting Started
+흩어진 기사가 모여 이슈가 되는 3D 공간 화면. 많이 다뤄진 이슈가 앞에, 숨은 이슈가 맨 안쪽에 있다.
 
-First, run the development server:
-
+## 실행
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev    # http://localhost:3000
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 스택
+Next.js(App Router) + TypeScript, CSS Modules, Canvas 2D(점), CSS transform(카드)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Tailwind는 뼈대에 그대로 있지만, 이 화면은 피그마 수치를 옮기기 쉬운 CSS Modules로 만들었다.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 구조
+| 파일 | 역할 |
+|---|---|
+| `src/data/issues.json` | 화면 데이터 (지금은 목업, `sample: false`로 바꾸면 '예시 데이터' 표시가 사라짐) |
+| `src/lib/types.ts` | 데이터 형식 |
+| `src/lib/space.ts` | 점 배치와 원근 계산 |
+| `src/lib/search.ts` | 문장 → 가까운 이슈 (지금은 글자 겹침, SBERT로 바꿀 자리) |
+| `src/components/IssueCard.*` | 피그마 카드 (열림/닫힘) |
+| `src/components/IssueSpace.*` | 로딩, 공간, 이동, 검색 |
 
-## Learn More
+## 폰트
+- 프리젠테이션: SIL OFL, `public/fonts/`에 포함
+- 그리운 김탕체: 파일 재배포 금지라 저장소에 넣지 않고 눈누 웹폰트로 불러옴
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`public/mock/`의 사진은 목업용이다. 공개 저장소에 올리기 전에 바꾸거나 지운다.
