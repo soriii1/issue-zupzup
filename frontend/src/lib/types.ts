@@ -1,7 +1,7 @@
 export type Article = {
   title: string;
   press: string;
-  date: string; // YYYY-MM-DD
+  date: string | null; // YYYY-MM-DD, 피드에 날짜가 없으면 null
   url: string;
   image?: string; // 없으면 첫 키워드로 대신 채운다
 };

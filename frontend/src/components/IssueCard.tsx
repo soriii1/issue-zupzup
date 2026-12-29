@@ -49,7 +49,7 @@ export default function IssueCard({ issue, total, active, open, onToggle }: Prop
                   <span className={styles.text}>
                     <span className={styles.headline}>{article.title}</span>
                     <span className={styles.source}>
-                      {article.date.replaceAll("-", ".")}. {article.press}
+                      {article.date && `${article.date.replaceAll("-", ".")}. `}{article.press}
                     </span>
                   </span>
                 </a>

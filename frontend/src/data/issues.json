@@ -1,295 +1,452 @@
 {
-  "total": 412,
-  "sample": true,
+  "total": 853,
+  "sample": false,
   "issues": [
     {
-      "id": "snow",
-      "title": "한파와 폭설",
-      "summary": "밤사이 내린 눈과 강추위로 출근길 불편이 이어지고 있어요.",
+      "id": "topic-8",
+      "title": "위험, 세포",
+      "summary": "“뒤로 걷기·왼손 양치로 치매 막는다?”… 1만 1,563명 추적이 밝힌 ‘진짜 뇌 운동’",
       "keywords": [
-        "한파",
-        "폭설",
-        "출근길"
+        "위험",
+        "세포",
+        "이유"
       ],
-      "count": 96,
+      "count": 106,
       "hidden": false,
       "articles": [
         {
-          "title": "밤사이 많은 눈, 출근길 대중교통 증편",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4&hl=ko&gl=KR&ceid=KR:ko",
-          "image": "/mock/snow-1.png"
+          "title": "“뒤로 걷기·왼손 양치로 치매 막는다?”… 1만 1,563명 추적이 밝힌 ‘진짜 뇌 운동’",
+          "press": "이뉴스코리아",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93bkhVOVFJMG5PbGw3TFd3UExfNUowdTA2ekpScE02YUhIRDl5RmNLNlpSc0dYMi1GRk5PdmwzNXpwamI1NVozb3RuSW41VU0?oc=5"
         },
         {
-          "title": "한파 길어지며 수도 동파 신고 늘어",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4&hl=ko&gl=KR&ceid=KR:ko",
-          "image": "/mock/snow-2.png"
+          "title": "[청년발언대] 2030 '암' 급증 속 비급여 약값에 막힌 치료…'선별급여·검진 확대' 시급",
+          "press": "청년일보",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jMEZEbU4ySHhpUUpNZVduYzJrRVR3MHZyQmZ6S2JzVXhZR21zQW5VbUdzUER0Z3J6NGlyY3J3Rnd0ajlmdUJzcDd3cWwxOFRoWXFBMmxWSUtwVFU1bkZ4OTNB?oc=5"
         },
         {
-          "title": "빙판길 낙상 주의, 이면도로 제설 더뎌",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4&hl=ko&gl=KR&ceid=KR:ko",
-          "image": "/mock/snow-3.png"
+          "title": "[분당제생병원과 건강상식] 독감, 단순한 감기가 아니다",
+          "press": "경기신문",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5"
         }
       ]
     },
     {
-      "id": "price",
-      "title": "연말 장바구니 물가",
-      "summary": "과일과 외식 가격이 오르면서 집에서 보내는 연말이 늘고 있어요.",
+      "id": "topic-0",
+      "title": "탄핵, 조희대",
+      "summary": "최대 시험대 오른 김민석 리더십…'曺탄핵·崔재심' 산넘어 산(종합)",
       "keywords": [
-        "물가",
-        "딸기",
-        "외식비"
+        "탄핵",
+        "조희대",
+        "학생총회"
       ],
-      "count": 78,
+      "count": 88,
       "hidden": false,
       "articles": [
         {
-          "title": "딸기값 오르자 케이크 가격도 들썩",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EB%AC%BC%EA%B0%80%20%EB%94%B8%EA%B8%B0&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "최대 시험대 오른 김민석 리더십…'曺탄핵·崔재심' 산넘어 산(종합)",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261219058751001"
         },
         {
-          "title": "연말 외식 대신 집밥, 간편식 찾는 손길",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EB%AC%BC%EA%B0%80%20%EB%94%B8%EA%B8%B0&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "서울대·연대·중대도 총회 연다…'조희대 탄핵 규탄' 확산",
+          "press": "노컷뉴스",
+          "date": null,
+          "url": "https://www.nocutnews.co.kr/news/6624500"
         },
         {
-          "title": "대형마트 연말 할인 경쟁 시작",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EB%AC%BC%EA%B0%80%20%EB%94%B8%EA%B8%B0&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "'대법원장 탄핵소추 규탄' 대학 학생총회 전국 확산 조짐",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220044800051"
         }
       ]
     },
     {
-      "id": "ai",
-      "title": "생성형 AI 규칙 만들기",
-      "summary": "AI로 만든 콘텐츠를 어디까지 허용하고 표시할지 논의 중이에요.",
+      "id": "topic-2",
+      "title": "AI, 기술",
+      "summary": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
       "keywords": [
-        "생성형 AI",
-        "저작권",
-        "표시제"
+        "AI",
+        "기술",
+        "로봇"
+      ],
+      "count": 88,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
+          "press": "AI타임스",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XdE5UQU5qbGY0bzZNZVRaekhaTDM2b0kyaU9JTHB2OXVZY25UN1RFR0xScHp2eldZN2RRUnp0N0hlQTMtU1NlM2tsemo0ZUZsaTFmd1ZDYUd2X1BhemROejhpaHVZbjN5eVE?oc=5"
+        },
+        {
+          "title": "[국산 NPU 기반 AI CCTV 전환]김성혜 리벨리온 B2G 리드 “국산 NPU, 성능 넘어 장기 운영 역량 입증해야”",
+          "press": "전자신문",
+          "date": "2026-12-20",
+          "url": "https://www.etnews.com/20261220000007"
+        },
+        {
+          "title": "정부·산업계, 에이전틱 AI 시장 키운다…내년 1000개 유통 목표",
+          "press": "지디넷코리아",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsNGcteTFKT2VxSjBiSC1xem0xeVRjZm9EMjVpbGN1WjVKZVpnWkQwMnpiX0JHUmVMYXNJSFU4RGkyNjR4NG5BRGtseTlLcE5QQTNVam1R?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-13",
+      "title": "포토, 힉스",
+      "summary": "[포토] 박지훈-박정웅 '분위기 넘어왔어'",
+      "keywords": [
+        "포토",
+        "힉스",
+        "박지훈"
+      ],
+      "count": 84,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "[포토] 박지훈-박정웅 '분위기 넘어왔어'",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015350611665"
+        },
+        {
+          "title": "[포토] '날아오른' 힉스",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122017052255865"
+        },
+        {
+          "title": "[포토] 이주영, 벼락같은 속공",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015384975983"
+        }
+      ]
+    },
+    {
+      "id": "topic-3",
+      "title": "지원, 겨울",
+      "summary": "폭설·강풍에 선자령 조난 속출…폭설 예보 주말 비상",
+      "keywords": [
+        "지원",
+        "겨울",
+        "최대"
+      ],
+      "count": 75,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "폭설·강풍에 선자령 조난 속출…폭설 예보 주말 비상",
+          "press": "KBS 뉴스",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tVUFXQi1EZ05PZUFfOWlPZlNLbXByeDdEc0pXM0FRTnR1OTIxZmE4aXREVll1aHJuZGludlRMdTFKUWJtVTBxTjJQR1NlN0V0TGJtd19JOU03UWM?oc=5"
+        },
+        {
+          "title": "靑, 경남 통영 '해상풍력 갈등' 조정‥\"민관협의체 구축\"",
+          "press": "MBC 뉴스",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnNHBWV1JTV0dJbzN0X2NMV1pDRTNsU2JrV1MyRUoxQ3pldGVJTzliZWNnNWhkZHJoc2pHTWQtMzF5TERvMUlnRVh5WEdLV0dCbTJZbmwyVmpCbnA0ZlZvZkUtVDRSMU5BaVNWa2hQSm4xaVNPVnJaQWpn0gF6QVVfeXFMTlJNaWlCU0xlY1ZSQWFUU0h5ZWhwaTFjNzR2R19Bc2ROMGVOdU9oSEZhYUJaaV9HZmZCUmtaalktQ0puUGFhYlRrdzFSODdocV9KTzljdmNIX3JrY2FsZ1VKZFJ4bkQxOG0yWXVBZHdZVzNPand1YXNCS3c?oc=5"
+        },
+        {
+          "title": "靑, 통영해상풍력 어민-사업자 갈등에 민관협의체 구성한다",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261218157800001"
+        }
+      ]
+    },
+    {
+      "id": "topic-10",
+      "title": "내년, 반도체",
+      "summary": "내년만 기다려야 하나…삼전닉스 '역대급 돈벼락' 터진다 [분석+]",
+      "keywords": [
+        "내년",
+        "반도체",
+        "전망"
+      ],
+      "count": 72,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "내년만 기다려야 하나…삼전닉스 '역대급 돈벼락' 터진다 [분석+]",
+          "press": "한국경제",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NVDV5ZDRsM0phOUZ2d19hNTgtZ1pEd3NyM2plU2lVX2tjR21PYnE4QWpsZnQydEVhVmFuTDBIQ0RXcU9ZNnpiWFMySENHQ1FibkVoSlBRSnAtUQ?oc=5"
+        },
+        {
+          "title": "한은 \"물가안정·고물가 국면 경계…반도체發 여유자금은 복병\"",
+          "press": "연합인포맥스",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JZ25lT24yaHN5MjU0cUh4aUlIWm5lNS1ZNGNxRjQwM1FsS0I2M2hlQUNBWFlicEZJZU5GZ1cxaXEwZWdMZ3pYTmxfMzVERDhjY2hOeUd1Rm5XTkg4SngyZDhfQnpFTFlUdHkwbm1wbWo?oc=5"
+        },
+        {
+          "title": "BTC·금 하락에 흔들리는 테더 준비금…“초과분 60억달러 유지”(종합)",
+          "press": "블록미디어",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95ZXpHQjNKZFR0QWNwb1JuQVE4VlBoeVBGeGlZblZ6N2VqWmxxQlhVVHFnMnZPN2hZVFNadzhVb2tQU0ZEU3NXNm9sUzYzQXBFYkkxUGFIMUw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-7",
+      "title": "부고, 서울",
+      "summary": "‘굿파트너2’ 권해효, 장나라 친부였나…엄마 장례식장 찾은 충격 엔딩",
+      "keywords": [
+        "부고",
+        "서울",
+        "사망"
       ],
       "count": 64,
       "hidden": false,
       "articles": [
         {
-          "title": "AI로 만든 콘텐츠, 표시 기준 논의",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EC%A0%80%EC%9E%91%EA%B6%8C&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "‘굿파트너2’ 권해효, 장나라 친부였나…엄마 장례식장 찾은 충격 엔딩",
+          "press": "스포츠경향",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pZk9XSmNnSUk4MXRncDJfUjZqTkhSVmRkbXNWYkxJZVRqUVZhRjlZenZzRndGbzdyRTZwNUYwcWp5YnlhaGQ1Vm1oaGdvVEVmMEtxZnVHZ0xnWWl1VHfSAWNBVV95cUxPLWtuek1ZVzQ2ZklkNkJqYlFXQUdpY1ZKcGJiLU9EV2p2M3pvQTE0WnI2U3NXVjFIb0UyMmtuZHpSQl9LMnp3QWxuOXVFNzFlZHl0RWhaQnFRMldaXzVxOXJkUVE?oc=5"
         },
         {
-          "title": "창작자들 \"학습 데이터 공개해야\"",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EC%A0%80%EC%9E%91%EA%B6%8C&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "[단독] '대상받고 오열' 윤경호, 빅뱅 대성 만난다..김혜윤과 '집대성' 출연",
+          "press": "Chosunbiz",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnlJRE5nU1ZPVW9LaWJ6MnR6R1BfYUdwUkRIMEhZM2ljdlQ0VjkzU3AwblA2SnRVOHlQRzI5bkNYaHFOUXFkWUZRVWFpR1pQbEZqdmozSjY0SUhERUdOaEVYWXRkLXBxa3Y5RTUtdXNwUHlqaHpaUzIwaG9TUE5NNG1oRGwycmhraDRqYVZ3SF9pV2PSAacBQVVfeXFMT2RPZm9RZS05WVVXR21lbWNMRG5xa2pNNkloLXhHekdQTC1sREhnUzhnMVFmc01vYkdueTJPMHlBbU5Qc0F2b0Z3TVZwUWhzQnFYZ2l3UjJiaEQyVGZEZzlrMGgwdWJialJKOXF1RVpCdHN5Z2YweE5nT2ozeU5rNy1OMkNCX19VaklkZXNWQXhCNGh3YThHMlBUcWdwUVdZdFFPa3RleDg?oc=5"
         },
         {
-          "title": "학교 과제 속 AI, 어디까지 허용할까",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EC%A0%80%EC%9E%91%EA%B6%8C&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "환희, 무속인 찾아갔다가 깜짝…\"2028·2030년, 딸 기운 있다\"",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PdmxjYm9PeUVFMTBsMGZhVk1vMUtpM2o3UmFYM3ZRcl9rbWpZOFd2NVBxNllvbG9tZ1hNaVowUWlfS0NLWWk0S2w5RmNmSWRTVVVEaXAxV1pNeThSMFdibjJyTkM1TEVIVTdlNm92QWNEUzDSAXhBVV95cUxNRV93UE9EWGQ0b1VrSkdzeHVhSG9yZkJzVzVtSmUxTWtGbzFkQmJnU0lwNkRQTWQzOTBnOG1aekhkOFE5NjZDSWd2WUJYREstZ0VCWU41VmVYQ01LWW9RZ1dKM2NqUVdiSml3NWhpM1ZQb04wd0Jwc18?oc=5"
         }
       ]
     },
     {
-      "id": "popup",
-      "title": "크리스마스 팝업",
-      "summary": "성수동을 중심으로 연말 팝업이 열리며 사람이 몰리고 있어요.",
+      "id": "topic-12",
+      "title": "트럼프, 엔비디아",
+      "summary": "트럼프 ‘무역적자 청구서’ 압박 속 핵잠 등 안보협의 진전 요구한 이 대통령…‘동상이몽’ 정상회담",
       "keywords": [
-        "팝업",
-        "성수",
-        "크리스마스"
+        "트럼프",
+        "엔비디아",
+        "정상회담"
+      ],
+      "count": 59,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "트럼프 ‘무역적자 청구서’ 압박 속 핵잠 등 안보협의 진전 요구한 이 대통령…‘동상이몽’ 정상회담",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201542001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "[사설]트럼프의 안보·통상 압박 두드러진 한·미 정상회담",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201810001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "한미 정상회담 두고 국힘 \"호구 외교\", 민주 \"양국 파탄 바라나\"",
+          "press": "오마이뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295857"
+        }
+      ]
+    },
+    {
+      "id": "topic-1",
+      "title": "다시, 크리스마스",
+      "summary": "'역사의 무게' 벗은 K시대극, OTT 타고 날아오른다",
+      "keywords": [
+        "다시",
+        "크리스마스",
+        "연말"
       ],
       "count": 52,
       "hidden": false,
       "articles": [
         {
-          "title": "성수동 골목 채운 크리스마스 팝업",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%ED%8C%9D%EC%97%85%20%EC%84%B1%EC%88%98&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "'역사의 무게' 벗은 K시대극, OTT 타고 날아오른다",
+          "press": "한국경제",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mVXV5YTEwZXFZekNiQWJZRDF6ZGNrdVRqT05RSUhFd056Z2hwa2UwRHRQSmJidzF2ZVM5aU9fMlJEUF9vdDU3cF9pZlVhcEVUMXJxWXgyX2RBZw?oc=5"
         },
         {
-          "title": "대형 트리 앞 인파, 안전요원 늘려",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%ED%8C%9D%EC%97%85%20%EC%84%B1%EC%88%98&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "'100일의 거짓말' 이가경 곁을 스쳐간 경성 사람들 이야기",
+          "press": "OhmyNews",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nR05WbEhfSHZVb3RhQW95Ty0yVlVTWGxJRlF5WXV1MFNNdTVuNm9mbTlqOGZRbHVHREJZd0tmRUk0NVdxNnIyOE9PZlFmNjdqVlBIbVdmQ0hHZENZb1RMZ3Rpb1BoRGsxMGpsZERwMTA0NHhJQzM00gF0QVVfeXFMUGNDS3ZSTEtiS0ZRMV9RWUNNRDRZc1ZjU00xUHp5cHRYdEQ3eEpOYjZoM09PZVNob1lUS2lCOFEyNWpDZ0U4am9IclBLWnNJcEowcDl5c1d3R21VX1BtejRuRloxTGRBb0ZWaFN5OWZfVFMxQjA?oc=5"
         },
         {
-          "title": "하루짜리 팝업 뒤 남는 쓰레기 고민",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%ED%8C%9D%EC%97%85%20%EC%84%B1%EC%88%98&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "쇼미더머니처럼 랩배틀-K팝처럼 애절…뮤지컬 공식 뒤집은 ‘해밀턴’",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oaS1WdFdXdi1YSXpxNGVzUHBDTThHa01NbndzbktiNmxubk9XZ19wQU43MFh5bVVqWVZIV3dzWDR4aHRseUdTTGdwbERVVGhPMG52d3VXNG9tbi1iWmRMNjFqSGdXczNGUURCZ1d2T3N6cWVZOVHSAWZBVV95cUxNUGZmdFIwNFRHS1RXOVByMzFBQWtYeFhPWUExcUZJTDBDQ0tON0FWX1BlNU9JeHQxdHh3bDdWQzZLcFAtOFp4WTRMcmN1T0ZMUEp4dy10Sm5ORF9Nd2NGTk5tWVRSakE?oc=5"
         }
       ]
     },
     {
-      "id": "exam",
-      "title": "정시 원서 눈치싸움",
-      "summary": "원서 접수를 앞두고 합격선과 경쟁률에 관심이 쏠리고 있어요.",
+      "id": "topic-6",
+      "title": "FA, 우승",
+      "summary": "동양인 최초 NHL 무대 밟은 백지선 “힘든 곳에서 버텼기에 더 ‘판타스틱’한 시절”[이헌재의 인생홈런]",
       "keywords": [
-        "정시",
-        "원서",
-        "경쟁률"
+        "FA",
+        "우승",
+        "가스공사"
       ],
-      "count": 41,
+      "count": 49,
       "hidden": false,
       "articles": [
         {
-          "title": "정시 원서 접수 앞두고 설명회 북적",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%A0%95%EC%8B%9C%20%EC%9B%90%EC%84%9C&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "동양인 최초 NHL 무대 밟은 백지선 “힘든 곳에서 버텼기에 더 ‘판타스틱’한 시절”[이헌재의 인생홈런]",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://www.donga.com/news/Culture/article/all/20261220/135232841/1"
         },
         {
-          "title": "모집 인원 변화에 합격선 예측 엇갈려",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%A0%95%EC%8B%9C%20%EC%9B%90%EC%84%9C&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "히어로즈 구단 역대 FA 최고 금액... 주인공은 김호령",
+          "press": "오마이뉴스",
+          "date": "2026-12-20",
+          "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003295845"
         },
         {
-          "title": "수험생이 꼭 확인할 접수 마감 시각",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%A0%95%EC%8B%9C%20%EC%9B%90%EC%84%9C&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015012820950"
         }
       ]
     },
     {
-      "id": "flu",
-      "title": "독감 유행",
-      "summary": "독감 환자가 늘면서 병원 대기와 예방접종 문의가 많아졌어요.",
+      "id": "topic-11",
+      "title": "해킹, 유출",
+      "summary": "파쇄 문서 20분 만에 복원, 손동작 보고 휴대폰 비번 뚫어…AI에 위태로운 보안, 국내 대기업도 해킹 10배 늘어",
       "keywords": [
-        "독감",
-        "예방접종",
-        "병원"
+        "해킹",
+        "유출",
+        "비트코인"
       ],
-      "count": 33,
+      "count": 46,
       "hidden": false,
       "articles": [
         {
-          "title": "독감 환자 늘며 동네 병원 대기 길어져",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EB%8F%85%EA%B0%90%20%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "파쇄 문서 20분 만에 복원, 손동작 보고 휴대폰 비번 뚫어…AI에 위태로운 보안, 국내 대기업도 해킹 10배 늘어",
+          "press": "경향신문",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nU0J6THIyQVcwZWNLTWxzMXZIVld4VUN5M2dzcDgtYUdzTVJoUnRoNnJqbnNrOW1TaXNKektWVVJoTl8xTjNOUVg5TTNGSVYtTEt6Q2JJMU1FQdIBX0FVX3lxTE1OS21sOExsM2pzdmxGYWVuQjIxVTVIdml3YmR0RDlaaFpuaTRPRVMxXzF1bEQzdXlzWUg3eU55VVpweGhJQW04cXdFTnlvRm1RY1JQQS11aDYyX0tHUVhv?oc=5"
         },
         {
-          "title": "지금 맞아도 될까, 예방접종 문답",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EB%8F%85%EA%B0%90%20%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "[단독] 다우기술 ‘사방넷’서 개인정보 유출… API 인증키 탈취당해",
+          "press": "Chosunbiz",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk1VbXM1MFdJQ1hwU1ljNFRIVU1NWTNnODg0WExSRVM3VDdObEd1aG5nYjRadFBNY3RBNnU3RDhNRFVGV3NVeFBKcUNvMUhQRmVaT21lTG1Uc21taTg0VzEycXFuaVhEbFNteGU2MHBfZTA5R055eHBLcGFjRmppX1JR0gGWAUFVX3lxTFBvaVdKQVFrdkJGUW5QT084ODRvU3dKUnJtLTctMlBtUnNwOE5nd2VoODVqR2ZFaFozMUpqZlhtT2xGTXBLRUpEYk5UOGJSRGtlS3BmLUxKOU5yLUFodDFIMW05SEttd3RLSHN5ZUxhS1JTMGx0QXVDRkw4c1dTYVZUTXAzUEhwamVRMzNXYnVlRHFNcDJiUQ?oc=5"
         },
         {
-          "title": "방학 앞둔 학교, 결석 관리 안내",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EB%8F%85%EA%B0%90%20%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "양자컴 위협 커지자… 국내외 코인거래소 ‘지갑 대이동’",
+          "press": "IT조선",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yNExBMGJNWXIxcmZsZHVDV01EZGlNUnZ0Rzc3d3BZNXdsUDJqVHpobFJYV2RTMlM2Rmh2ZTBhV0twdlR1MEV1SVRLTk01bjh4aVhsVVdKNHQtbEtHbDNXQnZsT2s4bXdBVzNHTS1pZkzSAXRBVV95cUxOT3c4U0RYZE5QNFZSSjJkNl96aUw0LU8xX1pIRlRNenI2aGk0TUhsUEMzQ0hIbHFzdE5scFRxNFM0RS10RU1VSlFQX3FIclJGRVFlak9jbThmdm1hVzRlZzEtSHh6SzZyUzdHSXEwU3hLTHJCUw?oc=5"
         }
       ]
     },
     {
-      "id": "bookshop",
-      "title": "동네 책방의 겨울나기",
-      "summary": "손님이 줄어든 겨울, 작은 책방들이 모임으로 버티고 있어요.",
+      "id": "topic-9",
+      "title": "12월21일, 인사",
+      "summary": "12월21일 알림",
       "keywords": [
-        "책방",
-        "독서모임",
-        "골목"
+        "12월21일",
+        "인사",
+        "20일"
       ],
-      "count": 11,
-      "hidden": true,
+      "count": 37,
+      "hidden": false,
       "articles": [
         {
-          "title": "난로 옆 독서모임, 동네 책방의 겨울",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%B1%85%EB%B0%A9%20%EB%8F%85%EC%84%9C%EB%AA%A8%EC%9E%84&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "12월21일 알림",
+          "press": "한겨레",
+          "date": null,
+          "url": "https://www.hani.co.kr/arti/society/ngo/1292836.html"
         },
         {
-          "title": "책보다 모임, 작은 책방이 사는 법",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%B1%85%EB%B0%A9%20%EB%8F%85%EC%84%9C%EB%AA%A8%EC%9E%84&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "12월21일 궂긴소식",
+          "press": "한겨레",
+          "date": null,
+          "url": "https://www.hani.co.kr/arti/society/obituary/1292835.html"
         },
         {
-          "title": "골목 책방 지도 만든 주민들",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%B1%85%EB%B0%A9%20%EB%8F%85%EC%84%9C%EB%AA%A8%EC%9E%84&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "12월21일 인사",
+          "press": "한겨레",
+          "date": null,
+          "url": "https://www.hani.co.kr/arti/society/internalmove/1292834.html"
         }
       ]
     },
     {
-      "id": "house",
-      "title": "빈집을 고쳐 쓰는 마을",
-      "summary": "비어 있던 집이 마을 공간과 숙소로 다시 쓰이고 있어요.",
+      "id": "topic-5",
+      "title": "한은, 이전",
+      "summary": "[속보]靑 임광현 “한은, 지방 이전 대의에 동참하길…흔들림 없이 추진”",
       "keywords": [
-        "빈집",
-        "마을",
-        "재생"
+        "한은",
+        "이전",
+        "지방"
       ],
-      "count": 9,
+      "count": 17,
       "hidden": true,
       "articles": [
         {
-          "title": "10년 빈집, 마을 부엌으로 바뀌다",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EB%B9%88%EC%A7%91%20%EB%A7%88%EC%9D%84&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "[속보]靑 임광현 “한은, 지방 이전 대의에 동참하길…흔들림 없이 추진”",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxY2JEZ1FFczRWSXpPTTloVWNNWUNQQU1kNWZseUxITmNOSTNObVB2MDNQZ01kRUxVRUU2MWpaX2FaWHJxbmFPNU9qWnlBb1FqYm4weUhNbURwT2x3SEoxdFFqamtrdHFsQVpDRnFMT1M3YkhDUDQ00gFmQVVfeXFMTW42N2hoT3hicGtQRnh5eGlaQjBZZUVid1ZxQVVkbTFQdEZtenBNbE9HOXFoM1ktM0lUY2EtYlEzSGZFRFdsajMyVUxGY3BQUlh1SW9sUlpwZVpnQVJ5RW14TEhoS0FB?oc=5"
         },
         {
-          "title": "빈집 고쳐 한 달 살기 숙소로",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EB%B9%88%EC%A7%91%20%EB%A7%88%EC%9D%84&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "임광현 \"한은, 공공기관 이전 대의에 동참하길…흔들림 없이 추진할 것\"",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://www.mt.co.kr/politics/2026/12/20/2026122017201429548"
         },
         {
-          "title": "빈집 수리, 비용은 누가 내나",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EB%B9%88%EC%A7%91%20%EB%A7%88%EC%9D%84&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "임광현 \"공공기관 이전은 시대적 소명…한은, 대의 동참하길\"",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220043200001"
         }
       ]
     },
     {
-      "id": "sign",
-      "title": "공연장 수어 통역",
-      "summary": "수어 통역이 함께하는 공연이 조금씩 늘고 있어요.",
+      "id": "topic-4",
+      "title": "스페이스X, 승부수",
+      "summary": "심장처럼 맥박 뛰는 빙하…위성에 포착된 놀라운 장면 [우주서 본 지구]",
       "keywords": [
-        "수어",
-        "공연",
-        "접근성"
+        "스페이스X",
+        "승부수",
+        "지구"
       ],
-      "count": 7,
+      "count": 16,
       "hidden": true,
       "articles": [
         {
-          "title": "무대 위 수어 통역사, 배우와 함께 서다",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%88%98%EC%96%B4%20%EA%B3%B5%EC%97%B0&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "심장처럼 맥박 뛰는 빙하…위성에 포착된 놀라운 장면 [우주서 본 지구]",
+          "press": "지디넷코리아",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95cV8tckNMTUhUSU5WRThwY1BhempPSjAyOTl0T3oxSE16SGZySkhwaGk0alIyTWkxeEFKdW95T19Nb3hvRjZTTXVqRVNDMG45ejJMbGtB?oc=5"
         },
         {
-          "title": "자막과 수어로 함께 보는 연극",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%88%98%EC%96%B4%20%EA%B3%B5%EC%97%B0&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "‘빅뱅’ 너머, 우주의 기원을 좇는 탐험가들 [.txt]",
+          "press": "한겨레",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12QXA5TzAzLTlUclk4aWxha1V0NDhhelllQ3lpN2haVVR3WTVDMUx3ekx6cEZvUkRReExqQ2lPUzlsbmI3eGNKeXlSdEc5VlVKSkoxRXlZa1FTa3hqS0NaQ2FiSnpLU3Zk?oc=5"
         },
         {
-          "title": "수어 통역 공연, 예매 정보는 부족",
-          "press": "예시신문",
-          "date": "2026-12-24",
-          "url": "https://news.google.com/search?q=%EC%88%98%EC%96%B4%20%EA%B3%B5%EC%97%B0&hl=ko&gl=KR&ceid=KR:ko"
+          "title": "아르테미스 2호 성공부터 외계행성에서 새로운 발견까지!",
+          "press": "어린이동아",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rT2o2dTRFeWN4T2ludi1wUlZrbE9sSGk0NGFZYmdUUHc1T1JxN2FYN0NYTU9NQlJ1ektTam4yOFpaaGQtWmt2dVJwV3dhMWxBcjdhVGMxT1RsV3BUeGRGQ1RieGVrOGpl?oc=5"
         }
       ]
     }
