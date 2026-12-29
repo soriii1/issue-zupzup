@@ -14,7 +14,7 @@ from sentence_transformers import SentenceTransformer
 
 import config
 from collect import fetch_news
-from preprocess import clean_text
+from preprocess import clean_text, parse_dates
 
 st.set_page_config(page_title="이슈줍줍", page_icon="📰", layout="wide")
 
@@ -116,7 +116,7 @@ if "df" in st.session_state:
 
     if "pubDate" in df.columns:
         tmp = df.copy()
-        tmp["date"] = pd.to_datetime(tmp["pubDate"], errors="coerce").dt.date
+        tmp["date"] = parse_dates(tmp["pubDate"]).dt.date
         timeline = tmp.pivot_table(index="date", columns="cluster",
                                    values="text", aggfunc="count").fillna(0)
         timeline.columns = [f"토픽{c}" for c in timeline.columns]

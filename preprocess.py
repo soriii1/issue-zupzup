@@ -19,6 +19,12 @@ def clean_text(s):
     return s.strip()
 
 
+def parse_dates(dates):
+    """피드마다 다른 날짜 형식을 모두 읽어 한국 시간으로 통일. 날짜가 없으면 NaT."""
+    parsed = pd.to_datetime(dates, format="mixed", errors="coerce", utc=True)
+    return parsed.dt.tz_convert("Asia/Seoul")
+
+
 def main():
     df = pd.read_csv(config.DATA_DIR / "raw.csv")
     df["title"] = df["title"].map(clean_text)

@@ -12,6 +12,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.manifold import TSNE
 
 import config
+from preprocess import parse_dates
 
 # Mac 한글 폰트 (깨짐 방지)
 matplotlib.rcParams["font.family"] = "AppleGothic"
@@ -60,7 +61,7 @@ def plot_timeline(df):
     if "pubDate" not in df.columns:
         return
     df = df.copy()
-    df["date"] = pd.to_datetime(df["pubDate"], errors="coerce").dt.date
+    df["date"] = parse_dates(df["pubDate"]).dt.date
     pivot = df.pivot_table(index="date", columns="cluster",
                            values="text", aggfunc="count").fillna(0)
     pivot.plot(figsize=(10, 5), cmap="tab20")
