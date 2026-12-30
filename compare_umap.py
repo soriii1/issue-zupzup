@@ -14,9 +14,9 @@ def main():
     red = np.load(config.DATA_DIR / "embeddings_umap.npy")
 
     km = best_by_silhouette(
-        red, lambda k: KMeans(n_clusters=k, random_state=42, n_init=10), config.K_RANGE)
+        red, lambda k: KMeans(n_clusters=k, random_state=42, n_init=10), config.UMAP_K_RANGE)
     ag = best_by_silhouette(
-        red, lambda k: AgglomerativeClustering(n_clusters=k), config.K_RANGE)
+        red, lambda k: AgglomerativeClustering(n_clusters=k), config.UMAP_K_RANGE)
     print(f"K-means   군집 {km['k']}개, 실루엣 {km['silhouette']:.3f}")
     print(f"계층 군집 군집 {ag['k']}개, 실루엣 {ag['silhouette']:.3f}")
 

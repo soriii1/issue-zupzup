@@ -9,6 +9,13 @@ import config
 
 TAG = re.compile(r"<[^>]+>")
 
+# 이슈가 아닌 기사: 사진 기사, 부고·인사·게시판, 운세, 경기 일정·결과표, 로또 번호, 헤드라인 모음
+NOT_ISSUE = re.compile(
+    r"^\s*\[(?:포토|부고|인사|게시판|오늘의 일정|[^\]]*(?:운세|헤드라인|중간순위|전적))\]"
+    r"|^\d+월\s?\d+일 (?:알림|궂긴소식|인사)$"
+    r"|^로또 .*당첨번호"
+)
+
 
 def clean_text(s):
     if not isinstance(s, str):
@@ -31,7 +38,10 @@ def main():
     df["text"] = df["title"]  # 군집에 쓸 텍스트 = 제목
 
     df = df[df["text"].str.len() > 5]
-    df = df.drop_duplicates(subset="text").reset_index(drop=True)
+    df = df.drop_duplicates(subset="text")
+    skip = df["title"].str.contains(NOT_ISSUE)
+    df = df[~skip].reset_index(drop=True)
+    print(f"이슈가 아닌 기사 {skip.sum()}건 제외 (포토, 부고, 인사, 운세 등)")
 
     out = config.DATA_DIR / "clean.csv"
     df.to_csv(out, index=False, encoding="utf-8-sig")

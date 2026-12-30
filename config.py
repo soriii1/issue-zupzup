@@ -46,3 +46,8 @@ QUERIES = [
 EMBED_MODEL = "jhgan/ko-sroberta-multitask"
 N_CLUSTERS = None
 K_RANGE = range(6, 16)
+
+# 화면에 보여줄 토픽(UMAP + K-means)의 개수 범위.
+# 실루엣은 k가 커져도 비슷해서(0.43~0.46) 점수만으로는 못 고른다.
+# 20보다 작으면 '건강', '스포츠' 같은 분야로 뭉치고, 35보다 크면 1~4건짜리로 쪼개진다.
+UMAP_K_RANGE = range(20, 36)

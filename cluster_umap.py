@@ -33,7 +33,7 @@ def main():
 
     # 실루엣으로 k 자동 선택
     best_k, best_s = None, -1
-    for k in config.K_RANGE:
+    for k in config.UMAP_K_RANGE:
         lab = KMeans(n_clusters=k, random_state=42, n_init=10).fit_predict(red)
         s = silhouette_score(red, lab)
         print(f"  k={k:2d} → 실루엣 {s:.3f}")
