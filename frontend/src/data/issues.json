@@ -1,17 +1,17 @@
 {
-  "total": 853,
+  "total": 785,
   "sample": false,
   "issues": [
     {
-      "id": "topic-8",
-      "title": "위험, 세포",
-      "summary": "“뒤로 걷기·왼손 양치로 치매 막는다?”… 1만 1,563명 추적이 밝힌 ‘진짜 뇌 운동’",
+      "id": "topic-9",
+      "title": "뇌와 심장 건강 습관",
+      "summary": "치매와 심혈관 질환을 막는 운동과 식사 연구가 이어졌어요",
       "keywords": [
         "위험",
-        "세포",
-        "이유"
+        "치매",
+        "세포"
       ],
-      "count": 106,
+      "count": 60,
       "hidden": false,
       "articles": [
         {
@@ -21,285 +21,29 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93bkhVOVFJMG5PbGw3TFd3UExfNUowdTA2ekpScE02YUhIRDl5RmNLNlpSc0dYMi1GRk5PdmwzNXpwamI1NVozb3RuSW41VU0?oc=5"
         },
         {
-          "title": "[청년발언대] 2030 '암' 급증 속 비급여 약값에 막힌 치료…'선별급여·검진 확대' 시급",
-          "press": "청년일보",
+          "title": "젊을 때 운동하면 20년 뒤 심장이 기억… 중년 심혈관 질환 줄이는 활동량",
+          "press": "이뉴스코리아",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YcS1IZWxicE5JNXR6elYzSnY0R1RnekRSUFlBanpWcER3N3EyVkktVU1CZHp3SEtCQkFLWUVkcF9VTXBuRjdtb1lWRmk2ZFU?oc=5"
+        },
+        {
+          "title": "“장이 늙으면 뇌도 늙을까?”… 장내 미생물에서 뇌 노화 단서 찾았다",
+          "press": "하이닥",
           "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jMEZEbU4ySHhpUUpNZVduYzJrRVR3MHZyQmZ6S2JzVXhZR21zQW5VbUdzUER0Z3J6NGlyY3J3Rnd0ajlmdUJzcDd3cWwxOFRoWXFBMmxWSUtwVFU1bkZ4OTNB?oc=5"
-        },
-        {
-          "title": "[분당제생병원과 건강상식] 독감, 단순한 감기가 아니다",
-          "press": "경기신문",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUFNPZW1KX0JCZWk3UC00RGlaODBNQUVDQ3JhNGYwUDdiZzFHY1Fic0ZYd3hPS1N5Q1VQWDVNSGFhSmdYOGNuU2FTTDYtUWlsMUpCQ3RLWGdLLWxiQWJ0VFJaN09aeUM4bWc?oc=5"
         }
       ]
     },
     {
-      "id": "topic-0",
-      "title": "탄핵, 조희대",
-      "summary": "최대 시험대 오른 김민석 리더십…'曺탄핵·崔재심' 산넘어 산(종합)",
+      "id": "topic-29",
+      "title": "프로스포츠 이적과 도전",
+      "summary": "FA 계약과 해외 무대에 나선 선수들 소식이 많아요",
       "keywords": [
-        "탄핵",
-        "조희대",
-        "학생총회"
-      ],
-      "count": 88,
-      "hidden": false,
-      "articles": [
-        {
-          "title": "최대 시험대 오른 김민석 리더십…'曺탄핵·崔재심' 산넘어 산(종합)",
-          "press": "연합뉴스",
-          "date": "2026-12-20",
-          "url": "https://www.yna.co.kr/view/AKR20261219058751001"
-        },
-        {
-          "title": "서울대·연대·중대도 총회 연다…'조희대 탄핵 규탄' 확산",
-          "press": "노컷뉴스",
-          "date": null,
-          "url": "https://www.nocutnews.co.kr/news/6624500"
-        },
-        {
-          "title": "'대법원장 탄핵소추 규탄' 대학 학생총회 전국 확산 조짐",
-          "press": "연합뉴스",
-          "date": "2026-12-20",
-          "url": "https://www.yna.co.kr/view/AKR20261220044800051"
-        }
-      ]
-    },
-    {
-      "id": "topic-2",
-      "title": "AI, 기술",
-      "summary": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
-      "keywords": [
-        "AI",
-        "기술",
-        "로봇"
-      ],
-      "count": 88,
-      "hidden": false,
-      "articles": [
-        {
-          "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
-          "press": "AI타임스",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XdE5UQU5qbGY0bzZNZVRaekhaTDM2b0kyaU9JTHB2OXVZY25UN1RFR0xScHp2eldZN2RRUnp0N0hlQTMtU1NlM2tsemo0ZUZsaTFmd1ZDYUd2X1BhemROejhpaHVZbjN5eVE?oc=5"
-        },
-        {
-          "title": "[국산 NPU 기반 AI CCTV 전환]김성혜 리벨리온 B2G 리드 “국산 NPU, 성능 넘어 장기 운영 역량 입증해야”",
-          "press": "전자신문",
-          "date": "2026-12-20",
-          "url": "https://www.etnews.com/20261220000007"
-        },
-        {
-          "title": "정부·산업계, 에이전틱 AI 시장 키운다…내년 1000개 유통 목표",
-          "press": "지디넷코리아",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsNGcteTFKT2VxSjBiSC1xem0xeVRjZm9EMjVpbGN1WjVKZVpnWkQwMnpiX0JHUmVMYXNJSFU4RGkyNjR4NG5BRGtseTlLcE5QQTNVam1R?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "topic-13",
-      "title": "포토, 힉스",
-      "summary": "[포토] 박지훈-박정웅 '분위기 넘어왔어'",
-      "keywords": [
-        "포토",
-        "힉스",
-        "박지훈"
-      ],
-      "count": 84,
-      "hidden": false,
-      "articles": [
-        {
-          "title": "[포토] 박지훈-박정웅 '분위기 넘어왔어'",
-          "press": "머니투데이",
-          "date": "2026-12-20",
-          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015350611665"
-        },
-        {
-          "title": "[포토] '날아오른' 힉스",
-          "press": "머니투데이",
-          "date": "2026-12-20",
-          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122017052255865"
-        },
-        {
-          "title": "[포토] 이주영, 벼락같은 속공",
-          "press": "머니투데이",
-          "date": "2026-12-20",
-          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015384975983"
-        }
-      ]
-    },
-    {
-      "id": "topic-3",
-      "title": "지원, 겨울",
-      "summary": "폭설·강풍에 선자령 조난 속출…폭설 예보 주말 비상",
-      "keywords": [
-        "지원",
-        "겨울",
-        "최대"
-      ],
-      "count": 75,
-      "hidden": false,
-      "articles": [
-        {
-          "title": "폭설·강풍에 선자령 조난 속출…폭설 예보 주말 비상",
-          "press": "KBS 뉴스",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tVUFXQi1EZ05PZUFfOWlPZlNLbXByeDdEc0pXM0FRTnR1OTIxZmE4aXREVll1aHJuZGludlRMdTFKUWJtVTBxTjJQR1NlN0V0TGJtd19JOU03UWM?oc=5"
-        },
-        {
-          "title": "靑, 경남 통영 '해상풍력 갈등' 조정‥\"민관협의체 구축\"",
-          "press": "MBC 뉴스",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnNHBWV1JTV0dJbzN0X2NMV1pDRTNsU2JrV1MyRUoxQ3pldGVJTzliZWNnNWhkZHJoc2pHTWQtMzF5TERvMUlnRVh5WEdLV0dCbTJZbmwyVmpCbnA0ZlZvZkUtVDRSMU5BaVNWa2hQSm4xaVNPVnJaQWpn0gF6QVVfeXFMTlJNaWlCU0xlY1ZSQWFUU0h5ZWhwaTFjNzR2R19Bc2ROMGVOdU9oSEZhYUJaaV9HZmZCUmtaalktQ0puUGFhYlRrdzFSODdocV9KTzljdmNIX3JrY2FsZ1VKZFJ4bkQxOG0yWXVBZHdZVzNPand1YXNCS3c?oc=5"
-        },
-        {
-          "title": "靑, 통영해상풍력 어민-사업자 갈등에 민관협의체 구성한다",
-          "press": "연합뉴스",
-          "date": "2026-12-20",
-          "url": "https://www.yna.co.kr/view/AKR20261218157800001"
-        }
-      ]
-    },
-    {
-      "id": "topic-10",
-      "title": "내년, 반도체",
-      "summary": "내년만 기다려야 하나…삼전닉스 '역대급 돈벼락' 터진다 [분석+]",
-      "keywords": [
-        "내년",
-        "반도체",
-        "전망"
-      ],
-      "count": 72,
-      "hidden": false,
-      "articles": [
-        {
-          "title": "내년만 기다려야 하나…삼전닉스 '역대급 돈벼락' 터진다 [분석+]",
-          "press": "한국경제",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NVDV5ZDRsM0phOUZ2d19hNTgtZ1pEd3NyM2plU2lVX2tjR21PYnE4QWpsZnQydEVhVmFuTDBIQ0RXcU9ZNnpiWFMySENHQ1FibkVoSlBRSnAtUQ?oc=5"
-        },
-        {
-          "title": "한은 \"물가안정·고물가 국면 경계…반도체發 여유자금은 복병\"",
-          "press": "연합인포맥스",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JZ25lT24yaHN5MjU0cUh4aUlIWm5lNS1ZNGNxRjQwM1FsS0I2M2hlQUNBWFlicEZJZU5GZ1cxaXEwZWdMZ3pYTmxfMzVERDhjY2hOeUd1Rm5XTkg4SngyZDhfQnpFTFlUdHkwbm1wbWo?oc=5"
-        },
-        {
-          "title": "BTC·금 하락에 흔들리는 테더 준비금…“초과분 60억달러 유지”(종합)",
-          "press": "블록미디어",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95ZXpHQjNKZFR0QWNwb1JuQVE4VlBoeVBGeGlZblZ6N2VqWmxxQlhVVHFnMnZPN2hZVFNadzhVb2tQU0ZEU3NXNm9sUzYzQXBFYkkxUGFIMUw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "topic-7",
-      "title": "부고, 서울",
-      "summary": "‘굿파트너2’ 권해효, 장나라 친부였나…엄마 장례식장 찾은 충격 엔딩",
-      "keywords": [
-        "부고",
-        "서울",
-        "사망"
-      ],
-      "count": 64,
-      "hidden": false,
-      "articles": [
-        {
-          "title": "‘굿파트너2’ 권해효, 장나라 친부였나…엄마 장례식장 찾은 충격 엔딩",
-          "press": "스포츠경향",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pZk9XSmNnSUk4MXRncDJfUjZqTkhSVmRkbXNWYkxJZVRqUVZhRjlZenZzRndGbzdyRTZwNUYwcWp5YnlhaGQ1Vm1oaGdvVEVmMEtxZnVHZ0xnWWl1VHfSAWNBVV95cUxPLWtuek1ZVzQ2ZklkNkJqYlFXQUdpY1ZKcGJiLU9EV2p2M3pvQTE0WnI2U3NXVjFIb0UyMmtuZHpSQl9LMnp3QWxuOXVFNzFlZHl0RWhaQnFRMldaXzVxOXJkUVE?oc=5"
-        },
-        {
-          "title": "[단독] '대상받고 오열' 윤경호, 빅뱅 대성 만난다..김혜윤과 '집대성' 출연",
-          "press": "Chosunbiz",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnlJRE5nU1ZPVW9LaWJ6MnR6R1BfYUdwUkRIMEhZM2ljdlQ0VjkzU3AwblA2SnRVOHlQRzI5bkNYaHFOUXFkWUZRVWFpR1pQbEZqdmozSjY0SUhERUdOaEVYWXRkLXBxa3Y5RTUtdXNwUHlqaHpaUzIwaG9TUE5NNG1oRGwycmhraDRqYVZ3SF9pV2PSAacBQVVfeXFMT2RPZm9RZS05WVVXR21lbWNMRG5xa2pNNkloLXhHekdQTC1sREhnUzhnMVFmc01vYkdueTJPMHlBbU5Qc0F2b0Z3TVZwUWhzQnFYZ2l3UjJiaEQyVGZEZzlrMGgwdWJialJKOXF1RVpCdHN5Z2YweE5nT2ozeU5rNy1OMkNCX19VaklkZXNWQXhCNGh3YThHMlBUcWdwUVdZdFFPa3RleDg?oc=5"
-        },
-        {
-          "title": "환희, 무속인 찾아갔다가 깜짝…\"2028·2030년, 딸 기운 있다\"",
-          "press": "머니투데이",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PdmxjYm9PeUVFMTBsMGZhVk1vMUtpM2o3UmFYM3ZRcl9rbWpZOFd2NVBxNllvbG9tZ1hNaVowUWlfS0NLWWk0S2w5RmNmSWRTVVVEaXAxV1pNeThSMFdibjJyTkM1TEVIVTdlNm92QWNEUzDSAXhBVV95cUxNRV93UE9EWGQ0b1VrSkdzeHVhSG9yZkJzVzVtSmUxTWtGbzFkQmJnU0lwNkRQTWQzOTBnOG1aekhkOFE5NjZDSWd2WUJYREstZ0VCWU41VmVYQ01LWW9RZ1dKM2NqUVdiSml3NWhpM1ZQb04wd0Jwc18?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "topic-12",
-      "title": "트럼프, 엔비디아",
-      "summary": "트럼프 ‘무역적자 청구서’ 압박 속 핵잠 등 안보협의 진전 요구한 이 대통령…‘동상이몽’ 정상회담",
-      "keywords": [
-        "트럼프",
-        "엔비디아",
-        "정상회담"
-      ],
-      "count": 59,
-      "hidden": false,
-      "articles": [
-        {
-          "title": "트럼프 ‘무역적자 청구서’ 압박 속 핵잠 등 안보협의 진전 요구한 이 대통령…‘동상이몽’ 정상회담",
-          "press": "경향신문",
-          "date": null,
-          "url": "https://www.khan.co.kr/article/202612201542001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "title": "[사설]트럼프의 안보·통상 압박 두드러진 한·미 정상회담",
-          "press": "경향신문",
-          "date": null,
-          "url": "https://www.khan.co.kr/article/202612201810001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "title": "한미 정상회담 두고 국힘 \"호구 외교\", 민주 \"양국 파탄 바라나\"",
-          "press": "오마이뉴스",
-          "date": "2026-12-20",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295857"
-        }
-      ]
-    },
-    {
-      "id": "topic-1",
-      "title": "다시, 크리스마스",
-      "summary": "'역사의 무게' 벗은 K시대극, OTT 타고 날아오른다",
-      "keywords": [
-        "다시",
-        "크리스마스",
-        "연말"
-      ],
-      "count": 52,
-      "hidden": false,
-      "articles": [
-        {
-          "title": "'역사의 무게' 벗은 K시대극, OTT 타고 날아오른다",
-          "press": "한국경제",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mVXV5YTEwZXFZekNiQWJZRDF6ZGNrdVRqT05RSUhFd056Z2hwa2UwRHRQSmJidzF2ZVM5aU9fMlJEUF9vdDU3cF9pZlVhcEVUMXJxWXgyX2RBZw?oc=5"
-        },
-        {
-          "title": "'100일의 거짓말' 이가경 곁을 스쳐간 경성 사람들 이야기",
-          "press": "OhmyNews",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nR05WbEhfSHZVb3RhQW95Ty0yVlVTWGxJRlF5WXV1MFNNdTVuNm9mbTlqOGZRbHVHREJZd0tmRUk0NVdxNnIyOE9PZlFmNjdqVlBIbVdmQ0hHZENZb1RMZ3Rpb1BoRGsxMGpsZERwMTA0NHhJQzM00gF0QVVfeXFMUGNDS3ZSTEtiS0ZRMV9RWUNNRDRZc1ZjU00xUHp5cHRYdEQ3eEpOYjZoM09PZVNob1lUS2lCOFEyNWpDZ0U4am9IclBLWnNJcEowcDl5c1d3R21VX1BtejRuRloxTGRBb0ZWaFN5OWZfVFMxQjA?oc=5"
-        },
-        {
-          "title": "쇼미더머니처럼 랩배틀-K팝처럼 애절…뮤지컬 공식 뒤집은 ‘해밀턴’",
-          "press": "동아일보",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oaS1WdFdXdi1YSXpxNGVzUHBDTThHa01NbndzbktiNmxubk9XZ19wQU43MFh5bVVqWVZIV3dzWDR4aHRseUdTTGdwbERVVGhPMG52d3VXNG9tbi1iWmRMNjFqSGdXczNGUURCZ1d2T3N6cWVZOVHSAWZBVV95cUxNUGZmdFIwNFRHS1RXOVByMzFBQWtYeFhPWUExcUZJTDBDQ0tON0FWX1BlNU9JeHQxdHh3bDdWQzZLcFAtOFp4WTRMcmN1T0ZMUEp4dy10Sm5ORF9Nd2NGTk5tWVRSakE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "topic-6",
-      "title": "FA, 우승",
-      "summary": "동양인 최초 NHL 무대 밟은 백지선 “힘든 곳에서 버텼기에 더 ‘판타스틱’한 시절”[이헌재의 인생홈런]",
-      "keywords": [
-        "FA",
+        "경기서",
         "우승",
-        "가스공사"
+        "NBA"
       ],
-      "count": 49,
+      "count": 41,
       "hidden": false,
       "articles": [
         {
@@ -315,23 +59,471 @@
           "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003295845"
         },
         {
-          "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
-          "press": "머니투데이",
+          "title": "이현중, 윈터 쇼케이스 첫 경기서 확인한 NBA 입성 과제",
+          "press": "오마이뉴스",
           "date": "2026-12-20",
-          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015012820950"
+          "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003295849"
         }
       ]
     },
     {
-      "id": "topic-11",
-      "title": "해킹, 유출",
-      "summary": "파쇄 문서 20분 만에 복원, 손동작 보고 휴대폰 비번 뚫어…AI에 위태로운 보안, 국내 대기업도 해킹 10배 늘어",
+      "id": "topic-4",
+      "title": "AI가 바꾸는 일상",
+      "summary": "게임, 수학, 보안까지 AI의 쓰임과 논란이 함께 다뤄져요",
+      "keywords": [
+        "AI",
+        "과학",
+        "중국"
+      ],
+      "count": 39,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "AI 덕에 중국서 뜨고, AI 때문에 내 그림도 의심받고…지금 우리 게임은",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201547001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "AI발 컴퓨터 혁명 온다…칩 없는 양자컴 승부 걸 때",
+          "press": "이데일리",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2d6cXBSVzF5b3NLWE9ZdHV0bXFJbUNfaVJlcFVYU2FJY0hJVWllckZFRXFiX1pJUHBhYVk2ZkZDSV9GdGtSWElWU3JuZlh6UkNZM0xXbURlN3Y2cFJsc1lnNm04UUZFMXRwYXNFUERVQ3BNdW9MdjB3dWJiS21TdQ?oc=5"
+        },
+        {
+          "title": "AI는 붓, 데이터는 물감… 기계가 상상한 우주 저 끝의 모습",
+          "press": "조선일보",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeFFLT29ieEpNNXEtUWxzRVhJTUtnUWs5ZnJzNGF4NjExcndUSHFBUTJiVzNqZzNVR01vbElEdDBZWk1JTWp6d0xxZnFXd0ZkWnVYQ2pBZFo1ZG1LeU5PYkdKX1E2cnJjVHMxSk9WRFBCVEdDWTI3RzRoZnV3WS01Vkp6dVZLbEtXU1RleXhoQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-19",
+      "title": "새해 경제와 살림살이",
+      "summary": "초과세수 활용과 물가, 실손보험료 인상 전망이 나왔어요",
+      "keywords": [
+        "내년",
+        "실손보험료",
+        "세금"
+      ],
+      "count": 38,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "“생활인구의 역설…정부 재정 지원 체계 개편돼야”",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://www.donga.com/news/Society/article/all/20261220/135225945/1"
+        },
+        {
+          "title": "김민석 \"국민소득 특단대책 필요…정년연장 대승적 협의 중요\"",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220041700001"
+        },
+        {
+          "title": "[사설] 내년 슈퍼 예산 집행부터, 국민배당은 차분히 논의를",
+          "press": "한겨레",
+          "date": null,
+          "url": "https://www.hani.co.kr/arti/opinion/editorial/1292831.html"
+        }
+      ]
+    },
+    {
+      "id": "topic-22",
+      "title": "AI 에이전트 경쟁",
+      "summary": "기업과 정부가 일을 대신하는 AI 서비스 확대에 나섰어요",
+      "keywords": [
+        "AI",
+        "에이전틱",
+        "기술"
+      ],
+      "count": 37,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "정부·산업계, 에이전틱 AI 시장 키운다…내년 1000개 유통 목표",
+          "press": "지디넷코리아",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsNGcteTFKT2VxSjBiSC1xem0xeVRjZm9EMjVpbGN1WjVKZVpnWkQwMnpiX0JHUmVMYXNJSFU4RGkyNjR4NG5BRGtseTlLcE5QQTNVam1R?oc=5"
+        },
+        {
+          "title": "앤드류 쿵 SAS 아태 총괄 “제조 AI 다음 과제는 확산…데이터 거버넌스 필수”",
+          "press": "전자신문",
+          "date": "2026-12-20",
+          "url": "https://www.etnews.com/20261218000364"
+        },
+        {
+          "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
+          "press": "AI타임스",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XdE5UQU5qbGY0bzZNZVRaekhaTDM2b0kyaU9JTHB2OXVZY25UN1RFR0xScHp2eldZN2RRUnp0N0hlQTMtU1NlM2tsemo0ZUZsaTFmd1ZDYUd2X1BhemROejhpaHVZbjN5eVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-0",
+      "title": "대법원장 탄핵 정국",
+      "summary": "대법원장 탄핵소추를 두고 여야가 여론전을 벌이고 있어요",
+      "keywords": [
+        "탄핵",
+        "김민석",
+        "종합"
+      ],
+      "count": 35,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "최대 시험대 오른 김민석 리더십…'曺탄핵·崔재심' 산넘어 산(종합)",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261219058751001"
+        },
+        {
+          "title": "‘조희대 탄핵’ 여론전도 각개전투하는 ‘장한오’…국힘, 반사이익 흡수도 못해",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201703001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "박지원 \"김민석 대표 중심으로 뭉쳐 '曺 탄핵' 전념해야\"",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220036200054"
+        }
+      ]
+    },
+    {
+      "id": "topic-14",
+      "title": "한미 정상회담 이후",
+      "summary": "핵잠수함 등 안보 협의와 무역적자 문제가 함께 논의됐어요",
+      "keywords": [
+        "트럼프",
+        "정상회담",
+        "한미"
+      ],
+      "count": 34,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "트럼프 ‘무역적자 청구서’ 압박 속 핵잠 등 안보협의 진전 요구한 이 대통령…‘동상이몽’ 정상회담",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201542001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "[사설]트럼프의 안보·통상 압박 두드러진 한·미 정상회담",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201810001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "안보협상 물꼬 튼 李, 통상압박 안고 귀국",
+          "press": "전자신문",
+          "date": "2026-12-20",
+          "url": "https://www.etnews.com/20261220000066"
+        }
+      ]
+    },
+    {
+      "id": "topic-28",
+      "title": "대학가 학생총회",
+      "summary": "대법원장 탄핵소추에 반대하는 학생총회가 대학가에 번지고 있어요",
+      "keywords": [
+        "탄핵",
+        "조희대",
+        "학생총회"
+      ],
+      "count": 32,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "'대법원장 탄핵소추 규탄' 대학 학생총회 전국 확산 조짐",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220044800051"
+        },
+        {
+          "title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
+          "press": "한겨레",
+          "date": null,
+          "url": "https://www.hani.co.kr/arti/society/society_general/1292814.html"
+        },
+        {
+          "title": "경기 대학들도 '조희대 탄핵' 학생총회 잇따라 추진",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220030300061"
+        }
+      ]
+    },
+    {
+      "id": "topic-1",
+      "title": "의료 제도와 치료 소식",
+      "summary": "건보공단 특사경, 도수치료 기준과 감염병 연구가 다뤄졌어요",
+      "keywords": [
+        "환자",
+        "바이러스",
+        "발생"
+      ],
+      "count": 32,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "[분당제생병원과 건강상식] 독감, 단순한 감기가 아니다",
+          "press": "경기신문",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5"
+        },
+        {
+          "title": "[청년발언대] 2030 '암' 급증 속 비급여 약값에 막힌 치료…'선별급여·검진 확대' 시급",
+          "press": "청년일보",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jMEZEbU4ySHhpUUpNZVduYzJrRVR3MHZyQmZ6S2JzVXhZR21zQW5VbUdzUER0Z3J6NGlyY3J3Rnd0ajlmdUJzcDd3cWwxOFRoWXFBMmxWSUtwVFU1bkZ4OTNB?oc=5"
+        },
+        {
+          "title": "첫발 뗀 남아 '가다실' NIP…임상현장 성패는 인식전환",
+          "press": "메디칼타임즈",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwZVFRWk9rLTBUNkZDSEgxamU5WVNCaXBXb0FNaVVLd3AxQ3ZkSnJoTnh6aDVnUlN3Q3FxbDR6cERoOXgwelc4UG04azl1MlhKZVRYQ0E1a3Fvd1VoRjNNb1R5RFhzY1hjREk3eg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-8",
+      "title": "연예계 소식",
+      "summary": "결혼과 방송, 시상식 등 연예인들의 근황이 전해졌어요",
+      "keywords": [
+        "결혼",
+        "커플",
+        "하정우"
+      ],
+      "count": 30,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "[단독] '대상받고 오열' 윤경호, 빅뱅 대성 만난다..김혜윤과 '집대성' 출연",
+          "press": "Chosunbiz",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnlJRE5nU1ZPVW9LaWJ6MnR6R1BfYUdwUkRIMEhZM2ljdlQ0VjkzU3AwblA2SnRVOHlQRzI5bkNYaHFOUXFkWUZRVWFpR1pQbEZqdmozSjY0SUhERUdOaEVYWXRkLXBxa3Y5RTUtdXNwUHlqaHpaUzIwaG9TUE5NNG1oRGwycmhraDRqYVZ3SF9pV2PSAacBQVVfeXFMT2RPZm9RZS05WVVXR21lbWNMRG5xa2pNNkloLXhHekdQTC1sREhnUzhnMVFmc01vYkdueTJPMHlBbU5Qc0F2b0Z3TVZwUWhzQnFYZ2l3UjJiaEQyVGZEZzlrMGgwdWJialJKOXF1RVpCdHN5Z2YweE5nT2ozeU5rNy1OMkNCX19VaklkZXNWQXhCNGh3YThHMlBUcWdwUVdZdFFPa3RleDg?oc=5"
+        },
+        {
+          "title": "임찬규♥손새은 결혼식 현장 공개…이지영 “넘 부럽습니다”",
+          "press": "스포츠경향",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsbEFhR0wtMmktOW9hQkFwZmJaYzZhZUlJZ0JoSHNNTHhZSWRLdGtjX3lxc0VObnZJM0ZhMHhOZ21UTzdNREdLR0tjaWhwMXFVZVdxa0ZSVXZiZC1PRnfSAWNBVV95cUxPSHRFU0dMQmJ3cW54TFJEakV0UzBndTZocUg5SF9Id0lUSTJkSjlHSkgtcWFETnRHbVR4MURwaERzenNad09RRHBGLVp0bHlJZ3ZIWDZvTGJVLXBEQzR1WWFPYVU?oc=5"
+        },
+        {
+          "title": "이다해♥세븐 딸 해븐 양, ‘아빠 붕어빵’ 미소…“생후 한 달 미모가 이 정도?”",
+          "press": "스포츠경향",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLeVNjbzNGWW9MOUd0RmI2MEZZcDJUcEY2QTdZVXNCbEsxM0JVa05NX09LMUFpaktibGE0WGYyREplRzZzMmhNUTd2SHp3enU1NnpSdURwOEZVdkNyWXfSAWNBVV95cUxQRnB6V01VZnFnYkJqVUhWa29lU09INFA4eTlES1FLbThLdTI4QTZqbEZJNEhqLTJJV0FsN2ViYWZTSndCaVhuaUV5RUQ2dkNqQWhkeUxiWlBOTVNJdXZwRDJTVm8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-13",
+      "title": "코인과 증시 흐름",
+      "summary": "비트코인이 크게 출렁였고 연말 증시 전망이 엇갈려요",
+      "keywords": [
+        "비트코인",
+        "삼전닉스",
+        "달러"
+      ],
+      "count": 29,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "비트코인 반등, 달러만 보면 안다…“2018·2020·2022년 약달러시 바닥 형성”",
+          "press": "전자신문",
+          "date": "2026-12-20",
+          "url": "https://www.etnews.com/20261220000042"
+        },
+        {
+          "title": "BTC·금 하락에 흔들리는 테더 준비금…“초과분 60억달러 유지”(종합)",
+          "press": "블록미디어",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95ZXpHQjNKZFR0QWNwb1JuQVE4VlBoeVBGeGlZblZ6N2VqWmxxQlhVVHFnMnZPN2hZVFNadzhVb2tQU0ZEU3NXNm9sUzYzQXBFYkkxUGFIMUw?oc=5"
+        },
+        {
+          "title": "내년만 기다려야 하나…삼전닉스 '역대급 돈벼락' 터진다 [분석+]",
+          "press": "한국경제",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NVDV5ZDRsM0phOUZ2d19hNTgtZ1pEd3NyM2plU2lVX2tjR21PYnE4QWpsZnQydEVhVmFuTDBIQ0RXcU9ZNnpiWFMySENHQ1FibkVoSlBRSnAtUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-21",
+      "title": "사건사고와 가족 갈등",
+      "summary": "흉기 위협 같은 사건과 방송 속 부부 갈등 이야기가 섞여 있어요",
+      "keywords": [
+        "60대",
+        "최홍림",
+        "아내가"
+      ],
+      "count": 28,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "말다툼하던 아내 흉기로 위협 50대 구속영장 신청",
+          "press": "KBS 뉴스",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tRF9YVTZPTkRILXhzZjRiY0twcFgyZ1BRRTh3THBKMk5SRS16cnk4aUJvZ216YThBcnk0S3JiVUtVYml0WkU5eHhiSlp0dnlTeG9ubFNwS3JVdjA?oc=5"
+        },
+        {
+          "title": "주식으로 수억 날린 최홍림, 여자 문제까지…아내 \"이혼 원해\"",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/20/2026122017412898178"
+        },
+        {
+          "title": "남편 잃은 슬픔 틈타 성폭행 시도… 1억 내고 풀려났다",
+          "press": "조선일보",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFdBckp5WmVmT2lNR1Z5NU5jajBaYmx1NUdWX3JkOGVWc19CY1pLTVBDZ1RfR3dhRnN2bVRNejl2Z09EWGhjZFVEWjVNcHFpM1JOT2dETWVzRFM2WW1MSjloM1JndWtGQjc2SHZiQS01STFDVUd5SlRCRENIVkE4OFFnYTVMZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-18",
+      "title": "기후와 에너지 정책",
+      "summary": "태양광 확대와 전기차 보조금, 지역 지원 사업이 다뤄졌어요",
+      "keywords": [
+        "지원",
+        "최대",
+        "확대"
+      ],
+      "count": 28,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "기후재난 ‘손실피해기금’ 첫 집행… ‘역사적 첫걸음’ 뗐지만 갈 길 멀어",
+          "press": "한겨레",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1odDFWX2F0a0kyOENPVkx5NHUzU2VYc1QyR3l5dExUSlFfT2tVMGpyUGxiVzktd1h1eWRjS2x5MXFncmNoSFpmblZFekRSdDhROFZYVENjemJWWEMtc1RBLWlCNDlaZTVnLV9OcGx0UXZFUQ?oc=5"
+        },
+        {
+          "title": "기후부, 친환경 냉매 전환에 최대 30억 원 지원",
+          "press": "MBC 뉴스",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHSDdrRDRwU09HZmpUNXBTS1BTU0g0UUhIU3o1Q1gwemQteFdUVTlfYkpGZHAyRm5zWFhzaGlEYjI0LVJfMEJGQTJxbXVXUnFvMEJZUWRkRzdpa2xxR3UzZV91YkJSUlZEbk04Y25hYVFfRFhxMXltQ9IBeEFVX3lxTE1Lbk1QUzNjRGdyZmgzVy1raW9SMHJUVUhBTFBHZFlLelZfYlRXakpIY3J4TU5Cd1VSdDkzalMzR2NkNElHNXVlV1ZNQ0t4ckVLYW40V0FtZkJjM1Y3TUpoRnY0Y0J5LUx3ZWxhSEcyVEpOR3VtNkc0Yg?oc=5"
+        },
+        {
+          "title": "2030년까지 학교 태양광 확대…연 전기요금 450억원 절감 기대",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201412001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        }
+      ]
+    },
+    {
+      "id": "topic-7",
+      "title": "한파와 폭설",
+      "summary": "강원 산지에 눈이 쌓이고 바다에는 풍랑특보가 내려졌어요",
+      "keywords": [
+        "겨울",
+        "날씨",
+        "해외출장"
+      ],
+      "count": 27,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "폭설·강풍에 선자령 조난 속출…폭설 예보 주말 비상",
+          "press": "KBS 뉴스",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tVUFXQi1EZ05PZUFfOWlPZlNLbXByeDdEc0pXM0FRTnR1OTIxZmE4aXREVll1aHJuZGludlRMdTFKUWJtVTBxTjJQR1NlN0V0TGJtd19JOU03UWM?oc=5"
+        },
+        {
+          "title": "[날씨] 제주 주말 겨울 추위 찾아와…내일 저녁부터 ‘눈·비’, 바람도 강해",
+          "press": "KBS 뉴스",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OWTRmUVlNNklPU3NkVEZscmE0Y2JoRmpRYkFabzZKZmhFMG85bmFJNTlTUXY3WE9LUDJCYXNfbksyYmQ4QzFJV3hZbjZlNTgzVmN3NGRvd002ZkpkTGxfX0pHbEZuQQ?oc=5"
+        },
+        {
+          "title": "부산 모레까지 눈·비…강풍·높은 파도 ‘주의’",
+          "press": "KBS 뉴스",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpcXdTUmYzbG5mLXNGSGc4ZHc2ZG9zdVl0UVdieUZacnFuRE8wZlZjdjRXMVA5aERkZ21EbFFWakQ4UVp2TnRFQ2tHR2Jwam55bThFWTMwRWQxMmM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-10",
+      "title": "문화유산과 전시",
+      "summary": "팔만대장경 새기기와 서예, 미술관 전시 소식이 있어요",
+      "keywords": [
+        "다시",
+        "만에",
+        "지정"
+      ],
+      "count": 27,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "\"잊혀져가는 역사, 기억하고 보존해야\"韓 과학기술 첫 주소 '정동'···뿌리 찾아 모인 '특별한 송년회'",
+          "press": "헬로디디",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zZS1EeG9QTER4T0g0U1RQem03MnY1ekRSa2FkcnRUaDRGX2JucnhSNEFFWU5oajdVdFU1bDA3NDlyYkNKY3NOdGlNZll3RS1DMnlpb1QxZi1ZWUxGQW9QYzRpMnRJOU5IWFE?oc=5"
+        },
+        {
+          "title": "[모던 아트의 탄생] 방학 앞둔 가족관람객도 ‘눈이 가네’…미술관 문턱 낮추는 ‘쉬운 패널’부터 #해시태그, ‘전시감상지도’까지",
+          "press": "서울신문",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9laTJZRWdWaWFjamNWYXhOcDhrM2FKYXZMeGdLcFEwZld4LUZDZ20zNFU2OEJNRFBsT0YwUVZsM3pza3hrY3JMeWpkQWY3dDRHblBUMTZvOTdnZjFwX3hRc2RNOThDcWlMamJHTGkzSUFaVk1WVll2ZHNR?oc=5"
+        },
+        {
+          "title": "시대에 뒤처진 아름다움 [정문정의 대화의 발견]",
+          "press": "한겨레",
+          "date": null,
+          "url": "https://www.hani.co.kr/arti/opinion/column/1292820.html"
+        }
+      ]
+    },
+    {
+      "id": "topic-23",
+      "title": "공연과 연말 문화",
+      "summary": "뮤지컬 해밀턴과 연말 공연, 가요 결산이 화제예요",
+      "keywords": [
+        "크리스마스",
+        "연말",
+        "해밀턴"
+      ],
+      "count": 27,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "쇼미더머니처럼 랩배틀-K팝처럼 애절…뮤지컬 공식 뒤집은 ‘해밀턴’",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oaS1WdFdXdi1YSXpxNGVzUHBDTThHa01NbndzbktiNmxubk9XZ19wQU43MFh5bVVqWVZIV3dzWDR4aHRseUdTTGdwbERVVGhPMG52d3VXNG9tbi1iWmRMNjFqSGdXczNGUURCZ1d2T3N6cWVZOVHSAWZBVV95cUxNUGZmdFIwNFRHS1RXOVByMzFBQWtYeFhPWUExcUZJTDBDQ0tON0FWX1BlNU9JeHQxdHh3bDdWQzZLcFAtOFp4WTRMcmN1T0ZMUEp4dy10Sm5ORF9Nd2NGTk5tWVRSakE?oc=5"
+        },
+        {
+          "title": "미스터트롯4 10.6% 출발…상처가 깊이가 된 무대",
+          "press": "OBC 뉴스",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCSkdDaF81dDNkWl8tWFdwam5nR1hYVlBPdUVPWWZXZTBKQ1MzWWVpaHJ6RkVrZTh3UzVHN1Rmd1Vud1BzVGNqV3BrcjNZcVNDRmR6MHJxVURJUG5BUXBxdjRQZTVlU0pkN2c?oc=5"
+        },
+        {
+          "title": "공연장 밖에서 크리스마스 소동?...'스크루지' 뮤지컬도",
+          "press": "YTN",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yRTdaOUl3TGRTNzNlNTgzcDRXbG1WenIwS2UzcG4yZTdiMXczNzhXZXlPVU5HX3ZVdDludm5zLXpQYlFmX3F4RDZDcmtOSDJVV3ZydVhMZEN4T2RCc3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-16",
+      "title": "해킹과 정보 유출",
+      "summary": "기업 홈페이지 해킹으로 고객 정보가 새는 일이 잇따랐어요",
       "keywords": [
         "해킹",
         "유출",
-        "비트코인"
+        "보안"
       ],
-      "count": 46,
+      "count": 27,
       "hidden": false,
       "articles": [
         {
@@ -341,62 +533,158 @@
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nU0J6THIyQVcwZWNLTWxzMXZIVld4VUN5M2dzcDgtYUdzTVJoUnRoNnJqbnNrOW1TaXNKektWVVJoTl8xTjNOUVg5TTNGSVYtTEt6Q2JJMU1FQdIBX0FVX3lxTE1OS21sOExsM2pzdmxGYWVuQjIxVTVIdml3YmR0RDlaaFpuaTRPRVMxXzF1bEQzdXlzWUg3eU55VVpweGhJQW04cXdFTnlvRm1RY1JQQS11aDYyX0tHUVhv?oc=5"
         },
         {
+          "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+          "press": "보안뉴스",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYV9sanZTdDBxTUx1M2xWak80QjJCcWVKMGF6NjYzSHY0MGlhVFp6Qmp2Q3lNTVNzSWotT0hfTXJGQWdWVy1kTWZSTnFRUENscG9jT3FnUmpNVmlMQkdBR2hnRUZwczU5NEJJ?oc=5"
+        },
+        {
           "title": "[단독] 다우기술 ‘사방넷’서 개인정보 유출… API 인증키 탈취당해",
           "press": "Chosunbiz",
           "date": "2026-12-18",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk1VbXM1MFdJQ1hwU1ljNFRIVU1NWTNnODg0WExSRVM3VDdObEd1aG5nYjRadFBNY3RBNnU3RDhNRFVGV3NVeFBKcUNvMUhQRmVaT21lTG1Uc21taTg0VzEycXFuaVhEbFNteGU2MHBfZTA5R055eHBLcGFjRmppX1JR0gGWAUFVX3lxTFBvaVdKQVFrdkJGUW5QT084ODRvU3dKUnJtLTctMlBtUnNwOE5nd2VoODVqR2ZFaFozMUpqZlhtT2xGTXBLRUpEYk5UOGJSRGtlS3BmLUxKOU5yLUFodDFIMW05SEttd3RLSHN5ZUxhS1JTMGx0QXVDRkw4c1dTYVZUTXAzUEhwamVRMzNXYnVlRHFNcDJiUQ?oc=5"
-        },
-        {
-          "title": "양자컴 위협 커지자… 국내외 코인거래소 ‘지갑 대이동’",
-          "press": "IT조선",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yNExBMGJNWXIxcmZsZHVDV01EZGlNUnZ0Rzc3d3BZNXdsUDJqVHpobFJYV2RTMlM2Rmh2ZTBhV0twdlR1MEV1SVRLTk01bjh4aVhsVVdKNHQtbEtHbDNXQnZsT2s4bXdBVzNHTS1pZkzSAXRBVV95cUxOT3c4U0RYZE5QNFZSSjJkNl96aUw0LU8xX1pIRlRNenI2aGk0TUhsUEMzQ0hIbHFzdE5scFRxNFM0RS10RU1VSlFQX3FIclJGRVFlak9jbThmdm1hVzRlZzEtSHh6SzZyUzdHSXEwU3hLTHJCUw?oc=5"
         }
       ]
     },
     {
-      "id": "topic-9",
-      "title": "12월21일, 인사",
-      "summary": "12월21일 알림",
+      "id": "topic-3",
+      "title": "화재와 안전사고",
+      "summary": "서울 문화예술회관과 대전 숙박시설 등에서 불이 났어요",
       "keywords": [
-        "12월21일",
-        "인사",
-        "20일"
+        "서울",
+        "3명",
+        "이송"
       ],
-      "count": 37,
+      "count": 20,
       "hidden": false,
       "articles": [
         {
-          "title": "12월21일 알림",
-          "press": "한겨레",
-          "date": null,
-          "url": "https://www.hani.co.kr/arti/society/ngo/1292836.html"
+          "title": "서울 광진문화예술회관에서 불‥3명 병원 이송",
+          "press": "MBC 뉴스",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jbHg3eUNhNS1zMU1vQWtRNV9KeUg4dGRYY0diOFAwMVJ1OWx5cDh0SHRVZkc0ZVRHRDFlVUQ4MkVzU3Vqd1FORG41ZU9DQ1B1N1hvNUhvc29OMHFxNWxadTVmeGd6aGJJSkRJU1BLanpQZzNkcks5LdIBeEFVX3lxTE1LSVFFMTRNam5ETkhmQVNxcTJYZC1oeWdSdjBCM2E3a2xjY2NUaGR1bllOSGhDd2ZGRDJ0MXoyenc3alhWZFpWcFN4WE5SNkRiRHBjNk5seEZvc0NGem40YnZkNEpJdUxBSzQzbEpvR2ozT3FWWEY3Nw?oc=5"
         },
         {
-          "title": "12월21일 궂긴소식",
-          "press": "한겨레",
+          "title": "서울 광진문화예술회관서 화재…부상자 6명 중 3명 이송",
+          "press": "노컷뉴스",
           "date": null,
-          "url": "https://www.hani.co.kr/arti/society/obituary/1292835.html"
+          "url": "https://www.nocutnews.co.kr/news/6624456"
         },
         {
-          "title": "12월21일 인사",
-          "press": "한겨레",
+          "title": "서울 광진문화예술회관에서 불…6명 부상·3명 병원 이송",
+          "press": "경향신문",
           "date": null,
-          "url": "https://www.hani.co.kr/arti/society/internalmove/1292834.html"
+          "url": "https://www.khan.co.kr/article/202612201249011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         }
       ]
     },
     {
-      "id": "topic-5",
-      "title": "한은, 이전",
-      "summary": "[속보]靑 임광현 “한은, 지방 이전 대의에 동참하길…흔들림 없이 추진”",
+      "id": "topic-2",
+      "title": "도심 주택과 건설",
+      "summary": "도심 주택 공급 사업이 속도를 내고 해외 수주도 이어졌어요",
+      "keywords": [
+        "서울시",
+        "공급",
+        "규모"
+      ],
+      "count": 18,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "정부·서울시 도심 주택 공급 속도전…민간 재개발 탄력·공공 첫 착공",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://www.mt.co.kr/estate/2026/12/20/2026122014065770610"
+        },
+        {
+          "title": "도심 공공주택 복합사업, 인천 제물포역서 첫삽…후보지 발표 5년 만",
+          "press": "한겨레",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UVJiTzVyaFJGZlNWZnZYd2ZzaUMyRWRUMTVvS09Sb1JTSVM0TmdybnlvYXJpYWNEckpmeGN5Znc0d2ZUTTg0clJhblRTS1lqZWM0VkVOaEYzUkc1UkFXSnZFc3R3S0to?oc=5"
+        },
+        {
+          "title": "장위13-1·2구역 5971채 공급…을지로엔 4 ·5성급 호텔",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://www.donga.com/news/Society/article/all/20261220/135231637/1"
+        }
+      ]
+    },
+    {
+      "id": "topic-30",
+      "title": "일본 안보와 왕위 논의",
+      "summary": "일본의 안보 문서 개정과 여왕 허용 논의가 다뤄졌어요",
+      "keywords": [
+        "일본",
+        "아이코",
+        "촉구"
+      ],
+      "count": 17,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "“일본, 군국주의 시대 총력전 체제 부활”···중국 매체, 안보 3문서 개정 맹비난",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201620001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "강대국의 횡포와 일본의 나아갈 길 [세계의 창]",
+          "press": "한겨레",
+          "date": null,
+          "url": "https://www.hani.co.kr/arti/opinion/column/1292809.html"
+        },
+        {
+          "title": "日, 1250km 떨어진 섬들에 레이저-격납고 짓는다…中 견제 목적",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://www.donga.com/news/Inter/article/all/20261220/135232567/1"
+        }
+      ]
+    },
+    {
+      "id": "topic-12",
+      "title": "배구와 농구 순위 싸움",
+      "summary": "삼성화재가 3위에 오르고 가스공사는 5연승을 달렸어요",
+      "keywords": [
+        "가스공사",
+        "OK저축은행",
+        "삼성화재"
+      ],
+      "count": 17,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "다시 힘낸 삼성화재, OK저축은행 완파하고 3위로…이우진·왕빈 펄펄",
+          "press": "한겨레",
+          "date": null,
+          "url": "https://www.hani.co.kr/arti/sports/volleyball/1292813.html"
+        },
+        {
+          "title": "결정적인 순간 연이어 3점... 가스공사 5연승 주역 '2년 차' 김민규",
+          "press": "오마이뉴스",
+          "date": "2026-12-20",
+          "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003295867"
+        },
+        {
+          "title": "남자배구 삼성화재, OK저축은행 완파하고 3위로 상승",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220037200007"
+        }
+      ]
+    },
+    {
+      "id": "topic-6",
+      "title": "한국은행 지방 이전",
+      "summary": "청와대가 추진 뜻을 밝힌 가운데 찬반이 맞서고 있어요",
       "keywords": [
         "한은",
         "이전",
         "지방"
       ],
-      "count": 17,
-      "hidden": true,
+      "count": 16,
+      "hidden": false,
       "articles": [
         {
           "title": "[속보]靑 임광현 “한은, 지방 이전 대의에 동참하길…흔들림 없이 추진”",
@@ -419,16 +707,48 @@
       ]
     },
     {
-      "id": "topic-4",
-      "title": "스페이스X, 승부수",
-      "summary": "심장처럼 맥박 뛰는 빙하…위성에 포착된 놀라운 장면 [우주서 본 지구]",
+      "id": "topic-15",
+      "title": "생물과 과학 이야기",
+      "summary": "공룡 발견과 멸종동물 복원 논란 등 과학 이야기가 모였어요",
+      "keywords": [
+        "미스터리",
+        "세포",
+        "테킬라"
+      ],
+      "count": 16,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "다이어울프, 화석으로 복원했다더니…개 유전자 활용 의혹",
+          "press": "한겨레",
+          "date": null,
+          "url": "https://www.hani.co.kr/arti/science/science_general/1292818.html"
+        },
+        {
+          "title": "‘톱질 한 차례, 건빵 한 움큼’···코끼리 ‘뭄미’ 기형적 상아 수술 나선 부산동물원",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201656001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "디즈니 냉동 인간? 60년 만에 다시 보는 과학의 현주소",
+          "press": "사이언스타임즈",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0tWOEphOExVcHZ6Y1JjMjZJaVJEdU9hZi0zMUZyWVBlRjNwa3o3czIyU3pXN2VFVGxoTjVwTWJDUXY5dHg0Rm44akN0T3dsX2Jxa0ktN3owVjRUeVdWX2FmVTRORGVIOU5WMVRmc004RktxMEhTRlZVeGRmOFJqaWt3ckNIRnRoVXhpb3lsbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-24",
+      "title": "우주에서 온 소식",
+      "summary": "블랙홀과 별똥별 관측, 스페이스X의 로켓 회수 도전이 있어요",
       "keywords": [
         "스페이스X",
         "승부수",
         "지구"
       ],
-      "count": 16,
-      "hidden": true,
+      "count": 15,
+      "hidden": false,
       "articles": [
         {
           "title": "심장처럼 맥박 뛰는 빙하…위성에 포착된 놀라운 장면 [우주서 본 지구]",
@@ -447,6 +767,294 @@
           "press": "어린이동아",
           "date": "2026-12-15",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rT2o2dTRFeWN4T2ludi1wUlZrbE9sSGk0NGFZYmdUUHc1T1JxN2FYN0NYTU9NQlJ1ektTam4yOFpaaGQtWmt2dVJwV3dhMWxBcjdhVGMxT1RsV3BUeGRGQ1RieGVrOGpl?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-11",
+      "title": "CES와 새 전자제품",
+      "summary": "삼성전자와 LG전자가 CES에서 가전과 노트북 신제품을 공개해요",
+      "keywords": [
+        "공개",
+        "LG전자",
+        "CES서"
+      ],
+      "count": 14,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "\"일상복부터 고급 의류까지\"…삼성전자, CES서 '비스포크 AI 콤보' 공개",
+          "press": "연합인포맥스",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdF9ZWkJYeVZFY1JwMkhNc2IwRWViZWNpWDZSTHpKeXdfcngwMURfa19nRW1BMTRjUDktZFFQSHdxZWNnQ0VWbXB0aE12dFRWQmt0SzN2OTJLYnRscFhMVXVsbGRyTmE2TkMxQWRkR3U?oc=5"
+        },
+        {
+          "title": "삼성전자, CES서 고급·기능성 의류 관리하는 '비스포크 AI 콤보' 공개",
+          "press": "전자신문",
+          "date": "2026-12-20",
+          "url": "https://www.etnews.com/20261220000026"
+        },
+        {
+          "title": "AI 가전부터 로봇까지…삼성·LG 등 ‘CES 2027’서 혁신 기술 적용 신제품 공개",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://www.donga.com/news/Economy/article/all/20261220/135232142/1"
+        }
+      ]
+    },
+    {
+      "id": "topic-25",
+      "title": "유통과 장바구니 물가",
+      "summary": "편의점 택배와 협업 상품, 농산물 유통비용이 다뤄졌어요",
+      "keywords": [
+        "팔렸다",
+        "출시",
+        "한국신문협회"
+      ],
+      "count": 13,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "이마트24 ‘올라잇택배’ 인기 “고물가 시대, 택배비도 아낀다”",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201458001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "아옳이, 백화점 브랜드 90% 할인 내걸었다가 ‘역풍’…“본인들도 안 입을 옷 팔지 마세요”",
+          "press": "스포츠경향",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Nc1VGYmlYbWdhWk9taDlBSG5FRnBUWi1EMUpORi1Cc1Jkdm5sUW5rdGNsRHVtY3JpME0yY0x1ZnFiUHF1dlhkYlNaWXNsZC10RVdCZWFod0REb09mQmfSAWNBVV95cUxNVFlramo2QjhEbzI2LXVSSS1MWlcyUDg1WGo2c09jZ3NOSWlyMi1pYTJxTHJCS1BpbVRDY09nc0U1VUJMV2FRX1UzV2tFbHRUZ05iLU1PaVJRQjJmZkplbHRxd1U?oc=5"
+        },
+        {
+          "title": "쿠팡, '경기 동반성장 페어'서 소상공인 온라인 판로 확대 지원",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220032200030"
+        }
+      ]
+    },
+    {
+      "id": "topic-20",
+      "title": "장관 임명과 유엔 수장",
+      "summary": "행안부 장관 임명 논란과 유엔 사무총장 선출 실패가 전해졌어요",
+      "keywords": [
+        "임명",
+        "대통령",
+        "한준호"
+      ],
+      "count": 12,
+      "hidden": false,
+      "articles": [
+        {
+          "title": "상임이사국 거부권에 막힌 유엔 수장 선출···1961년 이후 첫 임시 대행 체제",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201653001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "상임이사국 거부권에 막힌 유엔 수장 선출···1961년 이후 첫 임시 체제",
+          "press": "경향신문",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81M3pHdWUyRjcwN1Zia3RzQ2I3SksteDVzLThlZVZSa1hvWlppNWVHNG51cU5xX1BrYkgzU3BJWDFSLXozUWQ4cmlfazdNTTljbVVBOXJEd0hEUdIBX0FVX3lxTE1lNTh1MVd2VmFEalBDbVA4QkNjSGNQZ2ZTZERTTi1vTUhYQkJMQ2liSUNqWVZOMnl2RXl2M0w4OGZRSUVSU1Juc2haYjlRV0EtdG1xQkNMc1JRaUxEOUxv?oc=5"
+        },
+        {
+          "title": "이 대통령, 여론 역행하며 한준호 임명 강행…후폭풍 클 듯",
+          "press": "한겨레",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wX3dOTFI5Y0NIU3F5THZKRHZIS2xtTmhFYmg3YlZySUNnVlRDRk9IU0dsWWJYYXA2VmJTYTVRYzVhUVBGcHl3Sm5QNHNHU1BjLTZxV2hTVkdnQW5EWFVDSjBpd3NwOUNxSjBB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-5",
+      "title": "엔비디아와 대만 반도체",
+      "summary": "트럼프의 엔비디아 칩 발언에 대만이 반발했어요",
+      "keywords": [
+        "엔비디아",
+        "대만",
+        "트럼프"
+      ],
+      "count": 11,
+      "hidden": true,
+      "articles": [
+        {
+          "title": "트럼프 \"엔비디아 칩, 메이드인차이나\" 발언…대만 '발끈'",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://www.mt.co.kr/world/2026/12/20/2026122015462191260"
+        },
+        {
+          "title": "\"엔비디아 이사회, 젠슨 황 사임 직후 트럼프 행정부와 접촉\"",
+          "press": "지디넷코리아",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oa2twdF9qaFBSYVFZUlRmZXhJc1FsYnFPZWREa013dHBpQXF4VTItOGZKZ0ZaQlpMRmlNb2c4c19RRjJDcGloc0poRS0wWkF5dDFZTFNR?oc=5"
+        },
+        {
+          "title": "\"베선트, 러트닉 '엔비디아 책임 떠넘기기' 격분\"-CNN",
+          "press": "머니투데이",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVX2xjdmVLSFVXQW1vSmJrYmNZNXV1cHQ5Q0RFQVQxZ0JWWWRTZmtmNkVOQm5oNzlqVEc5Y0pXQnlZcllqbWVzR0VZa3NDSUxPdm1IWV9MWjZXeHp5WENjTFBRMnl2dFA10gFuQVVfeXFMTzdmS2hQUlVaTjZwM3JwNnZTZFE4ZVU4c1FKclJtbnJqSEhlcnlWUlhicDdfLUdINDFLd2hXU21NcjgxeDZFQl9xeXFQMHVneWd3N2xSaDVuVEFHVnhucE5yaFFPU3JaMVZCVG1HSUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-32",
+      "title": "과학 연구와 윤리",
+      "summary": "배아 연구 규칙과 암호 공격 등 연구 현장의 쟁점이 모였어요",
+      "keywords": [
+        "연구",
+        "알았는데",
+        "인간"
+      ],
+      "count": 11,
+      "hidden": true,
+      "articles": [
+        {
+          "title": "비둘기 뇌에 전극 심어 원격 조종? 러시아의 ‘생체 드론’ 실험",
+          "press": "조선일보",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd3M3RmE0aTUtSWh5aFNCVDZjRk1YR2xFd3lZXzUyV01OOUhmQ09OTzMyTjhFbmpqZndsLUt5X1VDanhNNjlMWHZhQVRra3N4a2RsQVVTRlN2aC1TLTkxX3ZsYW9fSF9FQU5xQkJOMlp4SkNPMFljNzAtU0FzNFFVUS1IVQ?oc=5"
+        },
+        {
+          "title": "타원곡선암호 위험?... 中 연구자, 최신 GPT-6.3 아스트라 이용해 새 공격 방법 제시",
+          "press": "보안뉴스",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYjlEN3NiS3JTdW5XSHdXVUFNbGVZb21CS2lxUVJ2OFFVYzU1TWpzUENHQkNBT1R0VkZlYklOcHVObWhiVVdtZkROXzAyMGRYX2hOZ2hIcC1vdGxWQWdTZFBBTXVJSVB5U1g0?oc=5"
+        },
+        {
+          "title": "인간 배아 연구 ‘14일 규칙’ 흔들리나 [오철우의 과학풍경]",
+          "press": "한겨레",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16eDBvenZ0RWhaWk5LZ05CcWxoTjFnZlZrVFhrUFh3WnpoZUJUVWg0VW5jdW1UQUZDVEFJX2E5VkdXd1Qyd1YydDk5UFItREljekVLX3F4TjdtcHphUk1GOXNNakVidw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "topic-26",
+      "title": "중국의 선교 처벌과 추방",
+      "summary": "한국인으로 추정되는 이들이 중국에서 처벌, 추방됐어요",
+      "keywords": [
+        "추방",
+        "충돌",
+        "생존자"
+      ],
+      "count": 11,
+      "hidden": true,
+      "articles": [
+        {
+          "title": "中, 한국인 추정 외국인 '불법 선교'로 잇따라 처벌·추방",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220028700083"
+        },
+        {
+          "title": "한국인 7명, 中서 ‘불법 포교’ 처벌 추정…“사업 목적” 입국 뒤 선교 활동",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://www.donga.com/news/Inter/article/all/20261220/135231741/1"
+        },
+        {
+          "title": "美, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220035800009"
+        }
+      ]
+    },
+    {
+      "id": "topic-27",
+      "title": "청소년과 학교",
+      "summary": "청소년의 차별 콘텐츠 노출과 자사고 지원 감소가 다뤄졌어요",
+      "keywords": [
+        "콘텐츠",
+        "최저",
+        "지원자"
+      ],
+      "count": 10,
+      "hidden": true,
+      "articles": [
+        {
+          "title": "“한국 청소년 10명 중 8명 온라인 차별 콘텐츠 노출…불쾌감 OECD 1위”",
+          "press": "KBS 뉴스",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWN6WEtsZ2RwMVJ5YU0zNTcxd1VLVVZJNmZmMW9BdW9GRFBETFdGb3ZXWFZnOG9YaTNTSVdXb2FKWDdOSW5jaHNfWVlXTFRyS21JWHJyUEduZm16aG00ZVlRQzNndw?oc=5"
+        },
+        {
+          "title": "15세 청소년 82% 온라인 차별 콘텐츠 노출 경험…불쾌감 24개국 중 1위",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201404001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "title": "전국 자사고 지원자 10년새 최저…\"내신 1등급 부담 커져\"",
+          "press": "노컷뉴스",
+          "date": null,
+          "url": "https://www.nocutnews.co.kr/news/6624452"
+        }
+      ]
+    },
+    {
+      "id": "topic-31",
+      "title": "복권과 큰돈 이야기",
+      "summary": "같은 번호로 산 복권 당첨과 고가 낙찰 등이 화제예요",
+      "keywords": [
+        "잭팟",
+        "아파트",
+        "34억"
+      ],
+      "count": 7,
+      "hidden": true,
+      "articles": [
+        {
+          "title": "\"특별한 의미 담긴 조합\"…20년 같은 번호로 산 복권, 34억 잭팟",
+          "press": "뉴스1",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55WXBNVFlldE5od0xsT2hkTmlQa2hZdEZJTThxcGhhTmxWRTZ3bXh3OWNjd3MyRWJWMGVPWHJEQnJlc0JCYXpKRHhsT3RiaXdxRnhhX3VEMFFzeTYy?oc=5"
+        },
+        {
+          "title": "“특별한 의미 담긴 조합”…20년 같은 번호로 산 복권, 34억 잭팟",
+          "press": "동아일보",
+          "date": "2026-12-20",
+          "url": "https://www.donga.com/news/Inter/article/all/20261220/135231872/1"
+        },
+        {
+          "title": "“4000만원 베팅해 5억으로”…신들린 예측 '12배 잭팟'의 반전",
+          "press": "전자신문",
+          "date": "2026-12-20",
+          "url": "https://www.etnews.com/20261220000043"
+        }
+      ]
+    },
+    {
+      "id": "topic-17",
+      "title": "여객기 참사 2주기",
+      "summary": "유가족이 진상규명을 요구하며 정부 추모식에 불참하기로 했어요",
+      "keywords": [
+        "정부",
+        "스포츠",
+        "유가족"
+      ],
+      "count": 6,
+      "hidden": true,
+      "articles": [
+        {
+          "title": "여객기참사 유가족 \"진상규명 2년간 요원‥정부 주관 행사 보이콧\"",
+          "press": "MBC 뉴스",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mN2lXLVltMWpad0NKbmV2QzNDcGE5M0ZuTDZORGc4UUc0X0JfUGlVMlQ0V1BiclpIRjhoZGxyVDhDLVpFb3dCV2ozeDN4YlVHZ1QzMEJza3lyZ2RleGpUQ2VXX2xBdV8zR3Vvcy0wNVJuNmw5UzFLMtIBeEFVX3lxTFBVRy1IcTFUNW1uemstRG56bXUxbC1CaEdVdjY4bkFuOHBwQ3IzRTQ2Ql83aDF5Mmx0ZnFQN1E4eXI5WXZ1VUVJWWRyMjF5OUFDak94S0lyOWxZRkNSTTloODhPT2lkenJnc2xtZUdQUDNFOUYyMFpYQg?oc=5"
+        },
+        {
+          "title": "여객기참사 유가족 \"진실 없이 흐른 2년, 정부 추모식 불참\"",
+          "press": "연합뉴스",
+          "date": "2026-12-20",
+          "url": "https://www.yna.co.kr/view/AKR20261220033700054"
+        },
+        {
+          "title": "제주항공 참사 유가족협의회 “정부 주관 참사 2주기 추모식 불참”···사고조사 설명회도 해 넘길 듯",
+          "press": "경향신문",
+          "date": null,
+          "url": "https://www.khan.co.kr/article/202612201249001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         }
       ]
     }

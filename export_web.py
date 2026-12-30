@@ -1,6 +1,6 @@
 """UMAP 군집 결과를 프론트 화면 데이터로 내보냄 → frontend/src/data/issues.json
 
-사전: python main.py → python cluster_umap.py
+사전: python main.py → python cluster_umap.py → python label_topics.py (선택, AI 제목)
 실행: python export_web.py
 """
 import json
@@ -10,6 +10,7 @@ import pandas as pd
 
 import config
 from analyze import cluster_keywords
+from label_topics import load_labels, representative, topic_key
 from preprocess import parse_dates
 
 OUT = config.ROOT / "frontend" / "src" / "data" / "issues.json"
@@ -18,14 +19,11 @@ N_ARTICLES = 3
 HIDDEN_RATIO = 0.5  # 평균 기사 수의 절반보다 작으면 숨은 이슈 (analyze.py와 같은 기준)
 
 
-def make_title(keywords):
-    """이슈 제목. 지금은 상위 키워드 2개를 잇는 임시 방식."""
-    return ", ".join(keywords[:2])
-
-
-def make_summary(articles):
-    """이슈 요약. 지금은 대표 기사 제목을 그대로 쓰는 임시 방식."""
-    return articles[0]["title"]
+def make_label(label, keywords, articles):
+    """이슈 제목과 요약. AI 제목이 없으면 상위 키워드 2개와 대표 기사 제목을 쓴다."""
+    if label:
+        return label["title"], label["summary"]
+    return ", ".join(keywords[:2]), articles[0]["title"]
 
 
 def press_name(row):
@@ -44,27 +42,24 @@ def to_article(row):
     }
 
 
-def representative(emb, index):
-    """군집 중심에 가까운 순서로 기사 번호를 정렬."""
-    center = emb[index].mean(axis=0)
-    return index[np.argsort(-(emb[index] @ center))]
-
-
 def build(df, emb):
     df = df.assign(date=parse_dates(df["pubDate"]))
     # TF-IDF가 영문을 소문자로 바꾸므로 대문자로 되돌림 (ai → AI)
     keywords = {c: [str(w).upper() for w in words]
                 for c, words in cluster_keywords(df, top_n=N_KEYWORDS).items()}
+    labels = load_labels()
     sizes = df["cluster"].value_counts()
     issues = []
     for c, count in sizes.items():
         index = np.flatnonzero(df["cluster"] == c)
         top = representative(emb, index)[:N_ARTICLES]
         articles = [to_article(df.iloc[i]) for i in top]
+        label = labels.get(topic_key(df["title"].iloc[index]))
+        title, summary = make_label(label, keywords[c], articles)
         issues.append({
             "id": f"topic-{c}",
-            "title": make_title(keywords[c]),
-            "summary": make_summary(articles),
+            "title": title,
+            "summary": summary,
             "keywords": keywords[c],
             "count": int(count),
             "hidden": bool(count < sizes.mean() * HIDDEN_RATIO),
