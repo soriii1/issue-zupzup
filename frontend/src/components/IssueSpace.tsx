@@ -27,6 +27,7 @@ export default function IssueSpace({ data }: { data: IssueData }) {
   const footerRef = useRef<HTMLElement>(null);
   const counterRef = useRef<HTMLSpanElement>(null);
   const cardRefs = useRef<(HTMLElement | null)[]>([]);
+  const searchTurn = useRef(0);
   // 매 프레임 바뀌는 값은 state 대신 ref에 둔다 (다시 그리기 방지)
   const view = useRef({ cam: 0, target: 0, started: 0, done: false, still: false, dragged: false });
 
@@ -289,11 +290,14 @@ export default function IssueSpace({ data }: { data: IssueData }) {
     };
   }, [go, step]);
 
-  const search = (e: React.FormEvent<HTMLFormElement>) => {
+  const search = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const query = String(new FormData(e.currentTarget).get("q") ?? "").trim();
     if (!query) return;
-    const found = findNearestIssue(query, issues);
+    const turn = ++searchTurn.current;
+    setMessage("가까운 이슈를 찾고 있어요");
+    const found = await findNearestIssue(query, issues);
+    if (turn !== searchTurn.current) return; // 그사이 새로 검색했으면 예전 결과는 버린다
     if (found < 0) return setMessage("가까운 이슈가 없어요. 다른 표현으로 써보세요");
     setMessage(`가장 가까운 이슈는 '${issues[found].title}'`);
     go(found);
