@@ -5,7 +5,7 @@
 **이슈줍줍**은 최신 뉴스 기사를 자동으로 모아 **비슷한 기사끼리 묶고(군집)**,
 지금 어떤 이슈가 크게 다뤄지는지, 언제 떠올랐는지, 덜 주목받는 이슈는 무엇인지 한눈에 보여주는 서비스입니다.
 
-API 키나 회원가입 없이 바로 실행할 수 있어요.
+API 키 없이 바로 실행할 수 있어요. (토픽 제목을 AI로 만드는 단계만 선택으로 Claude API를 씁니다)
 
 ---
 
@@ -40,7 +40,7 @@ RSS     중복·태그   SBERT    K-means   비중·시계열·소수 이슈
 
 1. **수집** — 구글 뉴스 헤드라인·섹션 피드와 주요 언론사 RSS를 키워드 없이 통째로 수집합니다.
    검색어로 모으면 군집이 결국 검색어대로 나뉘기 때문에, 미리 정한 틀 없이 모아야 AI가 토픽을 *스스로* 발견할 수 있습니다.
-2. **정제** — HTML 태그, 언론사 꼬리표, 중복 기사를 제거합니다.
+2. **정제** — HTML 태그, 언론사 꼬리표, 중복 기사와 함께 포토·부고·인사·운세처럼 이슈가 아닌 기사를 제거합니다.
 3. **임베딩** — 한국어 문장 임베딩 모델 `jhgan/ko-sroberta-multitask`로 제목을 벡터로 바꿉니다.
    형태소 분석 없이도 "금리 인상"과 "기준금리 올려"처럼 표현이 달라도 뜻이 비슷하면 가까워집니다.
 4. **군집** — K-means로 묶고, 군집 개수 k는 실루엣 점수로 자동 선택합니다.
@@ -48,15 +48,18 @@ RSS     중복·태그   SBERT    K-means   비중·시계열·소수 이슈
 
 ## 🔬 알고리즘 비교
 
-같은 임베딩(기사 853건)에 세 가지 군집 알고리즘을 적용해 비교했습니다. (`compare.py`)
+같은 임베딩(기사 785건)에 세 가지 군집 알고리즘을 적용해 비교했습니다. (`compare.py`)
 
 | 모델 | 군집 수 | 실루엣 | 비고 |
 |---|---|---|---|
-| **K-means** ✅ | 8 | 0.035 | k 자동 선택, 토픽이 고르게 나뉨 |
-| 계층 군집 | 9 | 0.020 | K-means와 비슷하나 점수 낮음 |
-| DBSCAN | 2 | 0.672 | 847건이 노이즈로 빠져 실제로 쓸 수 없음 |
+| **K-means** ✅ | 8 | 0.033 | k 자동 선택, 토픽이 고르게 나뉨 |
+| 계층 군집 | 10 | 0.024 | K-means와 비슷하나 점수 낮음 |
+| DBSCAN | 2 | 0.672 | 779건이 노이즈로 빠져 실제로 쓸 수 없음 |
 
 DBSCAN은 점수만 높고 거의 모든 기사를 노이즈로 버려서, 해석 가능한 토픽을 주는 **K-means**를 최종 모델로 선택했습니다.
+
+웹 화면의 토픽은 UMAP으로 5차원까지 줄인 뒤 K-means로 묶습니다(33개, 줄인 공간에서 실루엣 0.445).
+구글 뉴스 섹션을 정답 대신 놓고 토픽 8개로 맞춰 비교하면, 순도가 K-means 48%에서 UMAP + K-means 55%로 올라갑니다. (`evaluate.py`)
 
 > **한계** — 뉴스 제목은 여러 주제가 섞여 있어(예: "AI 규제 법안 국회 통과" = 기술 + 정치) 토픽 경계가 흐리고,
 > 그래서 실루엣 점수가 전반적으로 낮게 나옵니다.
@@ -83,9 +86,20 @@ streamlit run app.py
 ```bash
 python main.py       # 수집 → 정제 → 임베딩 → 군집 → 분석 한 번에
 python compare.py    # 알고리즘 비교
-python cluster_umap.py && python export_web.py   # 웹 화면 데이터 만들기
 ```
 그래프는 `outputs/` 폴더에 저장됩니다.
+
+**웹 화면 실행** (분석 파이프라인을 먼저 실행)
+```bash
+python cluster_umap.py    # 화면용 토픽
+python label_topics.py    # AI 제목·요약 (선택)
+python export_web.py      # 화면 데이터
+python search_server.py   # 검색 서버 (켜 둔 채로)
+```
+```bash
+cd frontend && npm install && npm run dev   # 새 터미널에서, http://localhost:3000
+```
+AI 제목은 Claude API 인증이 필요합니다: `ant auth login   # 또는 ANTHROPIC_API_KEY 설정, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart`
 
 ## 📁 폴더 구조
 
@@ -101,6 +115,8 @@ issue-zupzup/
 ├── analyze.py       # 5. 분석·그래프 → outputs/
 ├── compare.py       # 알고리즘 비교 → outputs/algo_comparison.csv
 ├── cluster_umap.py  # UMAP + K-means → data/clustered_umap.csv
+├── label_topics.py  # AI 토픽 제목·요약 → data/labels.json
+├── search_server.py # 뜻으로 찾는 검색 서버
 ├── export_web.py    # 웹 화면 데이터 → frontend/src/data/issues.json
 ├── compare_umap.py  # UMAP 공간에서 알고리즘 비교
 ├── baseline_rule.py # 키워드 규칙 기준선

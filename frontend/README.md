@@ -20,7 +20,8 @@ Tailwind는 뼈대에 그대로 있지만, 이 화면은 피그마 수치를 옮
 | `src/data/issues.json` | 화면 데이터. 루트의 `export_web.py`가 만든다 (`sample: true`면 '예시 데이터' 표시) |
 | `src/lib/types.ts` | 데이터 형식 |
 | `src/lib/space.ts` | 점 배치와 원근 계산 |
-| `src/lib/search.ts` | 문장 → 가까운 이슈 (지금은 글자 겹침, SBERT로 바꿀 자리) |
+| `src/lib/search.ts` | 문장 → 가까운 이슈 (SBERT, 서버가 꺼져 있으면 글자 겹침) |
+| `src/app/api/search/route.ts` | 검색 요청을 루트의 `search_server.py`로 전달 (주소는 환경 변수 `SEARCH_URL`) |
 | `src/components/IssueCard.*` | 피그마 카드 (열림/닫힘) |
 | `src/components/IssueSpace.*` | 로딩, 공간, 이동, 검색 |
 
